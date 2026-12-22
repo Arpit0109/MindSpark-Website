@@ -1,0 +1,2166 @@
+/* ==========================================================
+   MINDSPARK CAREERS
+========================================================== */
+
+.ms-careers-page {
+    --careers-yellow: #ffc907;
+    --careers-yellow-soft: #fff4b8;
+
+    --careers-blue: #2878eb;
+    --careers-blue-deep: #174ea6;
+    --careers-blue-soft: #eaf3ff;
+
+    --careers-purple: #7758f6;
+    --careers-purple-soft: #f0ecff;
+
+    --careers-teal: #18ad9f;
+    --careers-teal-soft: #e6f8f5;
+
+    --careers-dark: #14161c;
+    --careers-navy: #111d32;
+
+    --careers-text: #454a54;
+    --careers-muted: #777d87;
+    --careers-border: #e1e6ed;
+
+    width: 100%;
+
+    overflow-x: clip;
+
+    background: #ffffff;
+
+    color:
+        var(--careers-dark);
+}
+
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.ms-careers-container {
+    position: relative;
+
+    z-index: 5;
+
+    width:
+        min(
+            1240px,
+            calc(100% - 48px)
+        );
+
+    margin-inline: auto;
+}
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.ms-careers-hero {
+    position: relative;
+
+    overflow: hidden;
+
+    padding:
+        95px 0 88px;
+
+    background:
+        linear-gradient(
+            125deg,
+            #ffffff 0%,
+            #ffffff 38%,
+            #f6f9ff 69%,
+            #fff8db 100%
+        );
+}
+
+
+/* ==========================================================
+   GRID BACKGROUND
+========================================================== */
+
+.ms-careers-grid-bg {
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0.35;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(34, 70, 120, 0.045) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(34, 70, 120, 0.045) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        105px 105px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.06)
+        );
+}
+
+
+/* ==========================================================
+   GLOWS
+========================================================== */
+
+.ms-careers-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.ms-careers-glow-blue {
+    width: 520px;
+    height: 520px;
+
+    left: -290px;
+    top: -220px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(40, 120, 235, 0.22),
+            transparent 70%
+        );
+}
+
+.ms-careers-glow-yellow {
+    width: 560px;
+    height: 560px;
+
+    right: -300px;
+    bottom: -290px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 201, 7, 0.29),
+            transparent 70%
+        );
+}
+
+
+/* ==========================================================
+   SIMPLE GEOMETRY
+   NO STARS
+========================================================== */
+
+.ms-careers-geometry {
+    position: absolute;
+
+    right: 4%;
+    top: 55px;
+
+    width: 125px;
+    height: 94px;
+
+    opacity: 0.2;
+
+    pointer-events: none;
+}
+
+.ms-careers-geometry span {
+    position: absolute;
+
+    display: block;
+}
+
+.ms-careers-geometry .yellow {
+    width: 62px;
+    height: 62px;
+
+    background:
+        var(--careers-yellow);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-careers-geometry .blue {
+    width: 62px;
+    height: 62px;
+
+    left: 62px;
+
+    background:
+        var(--careers-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            100% 100%
+        );
+}
+
+.ms-careers-geometry .purple {
+    width: 40px;
+    height: 40px;
+
+    left: 42px;
+    top: 36px;
+
+    border-radius: 50%;
+
+    background:
+        var(--careers-purple);
+}
+
+
+/* ==========================================================
+   HERO LAYOUT
+========================================================== */
+
+.ms-careers-hero-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(390px, 0.82fr);
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+
+/* ==========================================================
+   KICKER
+========================================================== */
+
+.ms-careers-kicker {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 13px;
+
+    color: #927200;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.66rem;
+    font-weight: 850;
+
+    letter-spacing: 0.14em;
+}
+
+.ms-careers-kicker > span {
+    width: 21px;
+    height: 3px;
+
+    border-radius: 100px;
+
+    background:
+        var(--careers-yellow);
+}
+
+
+/* ==========================================================
+   HERO TITLE
+========================================================== */
+
+.ms-careers-hero-copy h1 {
+    max-width: 690px;
+
+    margin: 0;
+
+    color:
+        var(--careers-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2.8rem,
+            5vw,
+            4.6rem
+        );
+
+    font-weight: 800;
+
+    line-height: 1.04;
+
+    letter-spacing:
+        -0.052em;
+}
+
+.ms-careers-hero-copy h1 span {
+    display: block;
+
+    color:
+        var(--careers-blue);
+}
+
+
+/* ==========================================================
+   HERO DESCRIPTION
+========================================================== */
+
+.ms-careers-hero-copy > p {
+    max-width: 620px;
+
+    margin:
+        24px 0 0;
+
+    color:
+        var(--careers-text);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.96rem;
+
+    line-height: 1.75;
+}
+
+
+/* ==========================================================
+   HERO ACTIONS
+========================================================== */
+
+.ms-careers-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 11px;
+
+    margin-top: 29px;
+}
+
+.ms-careers-primary-btn,
+.ms-careers-secondary-btn {
+    min-height: 51px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding:
+        12px 20px;
+
+    border-radius: 11px;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.78rem;
+    font-weight: 780;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.22s ease,
+        border-color 0.22s ease,
+        background 0.22s ease;
+}
+
+.ms-careers-primary-btn {
+    border:
+        1px solid
+        var(--careers-yellow);
+
+    background:
+        var(--careers-yellow);
+
+    color:
+        var(--careers-dark);
+
+    box-shadow:
+        0 6px 0
+        rgba(40, 120, 235, 0.68);
+}
+
+.ms-careers-primary-btn:hover {
+    color:
+        var(--careers-dark);
+
+    transform:
+        translateY(-2px);
+}
+
+.ms-careers-secondary-btn {
+    border:
+        1px solid
+        #293749;
+
+    background:
+        rgba(255, 255, 255, 0.75);
+
+    color:
+        var(--careers-dark);
+}
+
+.ms-careers-secondary-btn:hover {
+    border-color:
+        var(--careers-blue);
+
+    background:
+        var(--careers-blue-soft);
+
+    color:
+        var(--careers-blue);
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* ==========================================================
+   HERO NOTE
+========================================================== */
+
+.ms-careers-hero-note {
+    width: fit-content;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 30px;
+
+    padding:
+        12px 15px;
+
+    border:
+        1px solid
+        rgba(40, 120, 235, 0.13);
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            110deg,
+            var(--careers-blue-soft),
+            #fffbed
+        );
+}
+
+
+/* no star icon */
+
+.ms-careers-note-mark {
+    position: relative;
+
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    border-radius: 11px;
+
+    background:
+        var(--careers-yellow);
+}
+
+.ms-careers-note-mark span:first-child {
+    position: absolute;
+
+    width: 22px;
+    height: 22px;
+
+    background:
+        var(--careers-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-careers-note-mark span:last-child {
+    position: absolute;
+
+    width: 16px;
+    height: 16px;
+
+    right: 5px;
+    bottom: 5px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.8);
+}
+
+.ms-careers-hero-note small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #917200;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.49rem;
+    font-weight: 850;
+
+    letter-spacing: 0.09em;
+}
+
+.ms-careers-hero-note strong {
+    display: block;
+
+    color:
+        var(--careers-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+
+/* ==========================================================
+   OPPORTUNITY BOARD
+========================================================== */
+
+.ms-careers-opportunity-board {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 27px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    border-radius: 26px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            145deg,
+            #101a2d,
+            #15345e
+        );
+
+    box-shadow:
+        0 28px 65px
+        rgba(22, 46, 82, 0.18);
+}
+
+.ms-careers-opportunity-board::after {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -95px;
+    bottom: -95px;
+
+    border:
+        30px solid
+        rgba(255, 201, 7, 0.08);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   BOARD HEADER
+========================================================== */
+
+.ms-careers-board-header {
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 24px;
+}
+
+.ms-careers-board-header small {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color:
+        rgba(255, 255, 255, 0.4);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.49rem;
+    font-weight: 850;
+
+    letter-spacing: 0.11em;
+}
+
+.ms-careers-board-header h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.55rem;
+    font-weight: 720;
+}
+
+.ms-careers-open-status {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding:
+        7px 10px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    border-radius: 100px;
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    color:
+        rgba(255, 255, 255, 0.72);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.58rem;
+    font-weight: 700;
+}
+
+.ms-careers-open-status i {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        var(--careers-teal);
+
+    box-shadow:
+        0 0 0 5px
+        rgba(24, 173, 159, 0.13);
+}
+
+
+/* ==========================================================
+   BOARD LIST
+========================================================== */
+
+.ms-careers-board-list {
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+.ms-careers-board-row {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        32px 1fr 30px;
+
+    align-items: center;
+
+    gap: 11px;
+
+    padding:
+        14px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.08);
+
+    border-radius: 14px;
+
+    background:
+        rgba(255, 255, 255, 0.055);
+
+    text-decoration: none;
+
+    transition:
+        transform 0.22s ease,
+        background 0.22s ease,
+        border-color 0.22s ease;
+}
+
+.ms-careers-board-row:hover {
+    transform:
+        translateX(4px);
+
+    background:
+        rgba(255, 255, 255, 0.1);
+}
+
+.ms-careers-board-row.yellow:hover {
+    border-color:
+        rgba(255, 201, 7, 0.4);
+}
+
+.ms-careers-board-row.purple:hover {
+    border-color:
+        rgba(154, 129, 255, 0.4);
+}
+
+.ms-careers-board-row.blue:hover {
+    border-color:
+        rgba(92, 153, 242, 0.4);
+}
+
+
+/* ==========================================================
+   BOARD NUMBER
+========================================================== */
+
+.ms-careers-board-number {
+    color:
+        rgba(255, 255, 255, 0.35);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 0.76rem;
+    font-weight: 750;
+}
+
+.ms-careers-board-row small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.47rem;
+    font-weight: 850;
+
+    letter-spacing: 0.08em;
+}
+
+.ms-careers-board-row.yellow small {
+    color:
+        var(--careers-yellow);
+}
+
+.ms-careers-board-row.purple small {
+    color:
+        #ad99ff;
+}
+
+.ms-careers-board-row.blue small {
+    color:
+        #7db4ff;
+}
+
+.ms-careers-board-row strong {
+    display: block;
+
+    color:
+        rgba(255, 255, 255, 0.86);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.7rem;
+    font-weight: 650;
+
+    line-height: 1.4;
+}
+
+.ms-careers-board-arrow {
+    width: 29px;
+    height: 29px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    color:
+        rgba(255, 255, 255, 0.65);
+
+    font-size: 0.7rem;
+}
+
+
+/* ==========================================================
+   BOARD BOTTOM
+========================================================== */
+
+.ms-careers-board-bottom {
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    margin-top: 23px;
+
+    padding-top: 18px;
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.08);
+
+    color:
+        rgba(255, 255, 255, 0.4);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.56rem;
+    font-weight: 600;
+}
+
+.ms-careers-board-bottom i {
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.25);
+}
+
+
+/* ==========================================================
+   ROLES SECTION
+========================================================== */
+
+.ms-careers-roles-section {
+    padding:
+        100px 0 105px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8fbff 0%,
+            #ffffff 44%,
+            #fffdf7 100%
+        );
+}
+
+.ms-careers-role-group {
+    scroll-margin-top: 110px;
+}
+
+.ms-careers-job-group {
+    margin-top: 100px;
+
+    padding-top: 85px;
+
+    border-top:
+        1px solid
+        #e6e9ef;
+}
+
+
+/* ==========================================================
+   GROUP HEADING
+========================================================== */
+
+.ms-careers-group-heading {
+    display: grid;
+
+    grid-template-columns:
+        1fr 0.82fr;
+
+    align-items: end;
+
+    gap: 60px;
+
+    margin-bottom: 42px;
+}
+
+.ms-careers-group-heading h2 {
+    margin: 0;
+
+    color:
+        var(--careers-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2rem,
+            3.5vw,
+            2.85rem
+        );
+
+    font-weight: 780;
+
+    line-height: 1.18;
+
+    letter-spacing:
+        -0.035em;
+}
+
+.ms-careers-group-heading h2 span {
+    color:
+        var(--careers-blue);
+}
+
+.ms-careers-group-heading > p {
+    max-width: 500px;
+
+    margin:
+        0 0 4px;
+
+    color:
+        var(--careers-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.86rem;
+
+    line-height: 1.7;
+}
+
+
+/* ==========================================================
+   ROLE LIST
+========================================================== */
+
+.ms-careers-role-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* ==========================================================
+   ROLE
+========================================================== */
+
+.ms-careers-role {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        50px
+        minmax(250px, 0.95fr)
+        minmax(320px, 1.15fr);
+
+    gap:
+        22px 30px;
+
+    overflow: hidden;
+
+    padding: 30px;
+
+    border:
+        1px solid
+        var(--careers-border);
+
+    border-radius: 23px;
+
+    background:
+        rgba(255, 255, 255, 0.96);
+
+    box-shadow:
+        0 14px 38px
+        rgba(25, 45, 77, 0.065);
+
+    transition:
+        transform 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+.ms-careers-role:hover {
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 24px 52px
+        rgba(25, 45, 77, 0.11);
+}
+
+.ms-careers-role.yellow:hover {
+    border-color:
+        rgba(255, 201, 7, 0.48);
+}
+
+.ms-careers-role.purple:hover {
+    border-color:
+        rgba(119, 88, 246, 0.35);
+}
+
+.ms-careers-role.blue:hover {
+    border-color:
+        rgba(40, 120, 235, 0.35);
+}
+
+
+/* ==========================================================
+   ROLE NUMBER
+========================================================== */
+
+.ms-careers-role-number {
+    width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 12px;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.ms-careers-role.yellow
+.ms-careers-role-number {
+    color: #765b00;
+
+    background:
+        var(--careers-yellow-soft);
+}
+
+.ms-careers-role.purple
+.ms-careers-role-number {
+    color:
+        var(--careers-purple);
+
+    background:
+        var(--careers-purple-soft);
+}
+
+.ms-careers-role.blue
+.ms-careers-role-number {
+    color:
+        var(--careers-blue);
+
+    background:
+        var(--careers-blue-soft);
+}
+
+
+/* ==========================================================
+   ROLE TOP LINE
+========================================================== */
+
+.ms-careers-role-topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-bottom: 9px;
+}
+
+.ms-careers-role-type {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.55rem;
+    font-weight: 850;
+
+    letter-spacing: 0.1em;
+}
+
+.ms-careers-role-type i {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+}
+
+.ms-careers-role.yellow
+.ms-careers-role-type {
+    color: #9a7800;
+}
+
+.ms-careers-role.yellow
+.ms-careers-role-type i {
+    background:
+        var(--careers-yellow);
+}
+
+.ms-careers-role.purple
+.ms-careers-role-type {
+    color:
+        var(--careers-purple);
+}
+
+.ms-careers-role.purple
+.ms-careers-role-type i {
+    background:
+        var(--careers-purple);
+}
+
+.ms-careers-role.blue
+.ms-careers-role-type {
+    color:
+        var(--careers-blue);
+}
+
+.ms-careers-role.blue
+.ms-careers-role-type i {
+    background:
+        var(--careers-blue);
+}
+
+.ms-careers-short-title {
+    padding:
+        5px 8px;
+
+    border-radius: 100px;
+
+    background:
+        var(--careers-blue-soft);
+
+    color:
+        var(--careers-blue);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.52rem;
+    font-weight: 850;
+}
+
+
+/* ==========================================================
+   ROLE MAIN
+========================================================== */
+
+.ms-careers-role-main h3 {
+    margin: 0;
+
+    color:
+        var(--careers-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.3rem;
+    font-weight: 720;
+
+    line-height: 1.35;
+}
+
+.ms-careers-role-description {
+    margin:
+        13px 0 0;
+
+    color:
+        var(--careers-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.8rem;
+
+    line-height: 1.68;
+}
+
+
+/* ==========================================================
+   ROLE TAGS
+========================================================== */
+
+.ms-careers-role-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-top: 18px;
+}
+
+.ms-careers-role-tags span {
+    padding:
+        6px 9px;
+
+    border:
+        1px solid
+        #e5e8ed;
+
+    border-radius: 100px;
+
+    background:
+        #f8f9fb;
+
+    color:
+        #686e78;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.55rem;
+    font-weight: 650;
+}
+
+
+/* ==========================================================
+   RESPONSIBILITIES
+========================================================== */
+
+.ms-careers-small-label {
+    display: block;
+
+    margin-bottom: 14px;
+
+    color:
+        #9a9fa8;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.52rem;
+    font-weight: 850;
+
+    letter-spacing: 0.11em;
+}
+
+.ms-careers-responsibilities ul {
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+
+    margin: 0;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+.ms-careers-responsibilities li {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 9px;
+
+    color:
+        var(--careers-text);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.73rem;
+
+    line-height: 1.48;
+}
+
+.ms-careers-check {
+    width: 18px;
+    height: 18px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    margin-top: 1px;
+
+    border-radius: 50%;
+
+    font-size: 0.58rem;
+    font-weight: 900;
+}
+
+.ms-careers-role.yellow
+.ms-careers-check {
+    color: #806400;
+
+    background:
+        var(--careers-yellow-soft);
+}
+
+.ms-careers-role.purple
+.ms-careers-check {
+    color:
+        var(--careers-purple);
+
+    background:
+        var(--careers-purple-soft);
+}
+
+.ms-careers-role.blue
+.ms-careers-check {
+    color:
+        var(--careers-blue);
+
+    background:
+        var(--careers-blue-soft);
+}
+
+
+/* ==========================================================
+   ROLE FOOTER
+========================================================== */
+
+.ms-careers-role-footer {
+    grid-column:
+        2 / 4;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-top: 3px;
+
+    padding-top: 20px;
+
+    border-top:
+        1px solid
+        #eceff3;
+}
+
+
+/* ==========================================================
+   META
+========================================================== */
+
+.ms-careers-meta {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 15px 28px;
+}
+
+.ms-careers-meta-item {
+    position: relative;
+}
+
+.ms-careers-meta-item small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color:
+        #a0a5ad;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.49rem;
+    font-weight: 800;
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+.ms-careers-meta-item strong {
+    display: block;
+
+    color:
+        var(--careers-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.67rem;
+    font-weight: 700;
+}
+
+
+/* ==========================================================
+   APPLY BUTTON
+========================================================== */
+
+.ms-careers-apply {
+    min-height: 43px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    flex-shrink: 0;
+
+    padding:
+        10px 15px;
+
+    border-radius: 10px;
+
+    color:
+        var(--careers-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.69rem;
+    font-weight: 780;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.22s ease;
+}
+
+.ms-careers-role.yellow
+.ms-careers-apply {
+    background:
+        var(--careers-yellow);
+}
+
+.ms-careers-role.purple
+.ms-careers-apply {
+    background:
+        var(--careers-purple);
+
+    color: #ffffff;
+}
+
+.ms-careers-role.blue
+.ms-careers-apply {
+    background:
+        var(--careers-blue);
+
+    color: #ffffff;
+}
+
+.ms-careers-apply:hover {
+    color: inherit;
+
+    transform:
+        translateY(-2px);
+}
+
+.ms-careers-role.purple
+.ms-careers-apply:hover,
+.ms-careers-role.blue
+.ms-careers-apply:hover {
+    color: #ffffff;
+}
+
+
+/* ==========================================================
+   ROLE BOTTOM ACCENT
+========================================================== */
+
+.ms-careers-role-accent {
+    position: absolute;
+
+    left: 30px;
+    right: 30px;
+    bottom: 0;
+
+    height: 4px;
+
+    border-radius:
+        100px 100px 0 0;
+}
+
+.ms-careers-role.yellow
+.ms-careers-role-accent {
+    background:
+        var(--careers-yellow);
+}
+
+.ms-careers-role.purple
+.ms-careers-role-accent {
+    background:
+        var(--careers-purple);
+}
+
+.ms-careers-role.blue
+.ms-careers-role-accent {
+    background:
+        var(--careers-blue);
+}
+
+
+/* ==========================================================
+   CONTACT SECTION
+========================================================== */
+
+.ms-careers-contact {
+    padding:
+        20px 0 95px;
+
+    background:
+        #fffdf7;
+}
+
+.ms-careers-contact-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    overflow: hidden;
+
+    padding:
+        34px;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #111b2f,
+            #15345e
+        );
+
+    box-shadow:
+        0 22px 55px
+        rgba(18, 40, 74, 0.14);
+}
+
+.ms-careers-contact-copy {
+    max-width: 650px;
+}
+
+.ms-careers-contact-copy small {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color:
+        var(--careers-yellow);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.52rem;
+    font-weight: 850;
+
+    letter-spacing: 0.11em;
+}
+
+.ms-careers-contact-copy h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            1.45rem,
+            2.4vw,
+            2rem
+        );
+
+    font-weight: 720;
+}
+
+.ms-careers-contact-copy p {
+    margin:
+        10px 0 0;
+
+    color:
+        rgba(255, 255, 255, 0.58);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.76rem;
+
+    line-height: 1.65;
+}
+
+
+/* ==========================================================
+   EMAIL BUTTON
+========================================================== */
+
+.ms-careers-email-btn {
+    min-width: 315px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding:
+        16px 18px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.11);
+
+    border-radius: 15px;
+
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    text-decoration: none;
+
+    transition:
+        background 0.22s ease,
+        transform 0.22s ease;
+}
+
+.ms-careers-email-btn:hover {
+    background:
+        rgba(255, 255, 255, 0.12);
+
+    transform:
+        translateY(-2px);
+}
+
+.ms-careers-email-btn small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color:
+        rgba(255, 255, 255, 0.36);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.47rem;
+    font-weight: 850;
+
+    letter-spacing: 0.1em;
+}
+
+.ms-careers-email-btn strong {
+    display: block;
+
+    color:
+        rgba(255, 255, 255, 0.86);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.66rem;
+    font-weight: 650;
+
+    overflow-wrap: anywhere;
+}
+
+.ms-careers-email-btn > span {
+    width: 37px;
+    height: 37px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background:
+        var(--careers-yellow);
+
+    color:
+        var(--careers-dark);
+}
+
+
+/* ==========================================================
+   1050px
+========================================================== */
+
+@media (max-width: 1050px) {
+
+    .ms-careers-hero-layout {
+        grid-template-columns:
+            1fr 390px;
+
+        gap: 38px;
+    }
+
+    .ms-careers-role {
+        grid-template-columns:
+            48px
+            minmax(220px, 0.85fr)
+            minmax(280px, 1fr);
+
+        gap:
+            20px 24px;
+    }
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .ms-careers-container {
+        width:
+            min(
+                760px,
+                calc(100% - 36px)
+            );
+    }
+
+    .ms-careers-hero {
+        padding:
+            75px 0;
+    }
+
+    .ms-careers-hero-layout {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .ms-careers-kicker {
+        justify-content: center;
+    }
+
+    .ms-careers-hero-copy h1,
+    .ms-careers-hero-copy > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ms-careers-actions {
+        justify-content: center;
+    }
+
+    .ms-careers-hero-note {
+        margin-left: auto;
+        margin-right: auto;
+
+        text-align: left;
+    }
+
+    .ms-careers-opportunity-board {
+        max-width: 650px;
+
+        margin: 15px auto 0;
+
+        text-align: left;
+    }
+
+
+    /* GROUP */
+
+    .ms-careers-group-heading {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+
+        text-align: center;
+    }
+
+    .ms-careers-group-heading
+    .ms-careers-kicker {
+        justify-content: center;
+    }
+
+    .ms-careers-group-heading > p {
+        max-width: 620px;
+
+        margin:
+            0 auto;
+    }
+
+
+    /* ROLE */
+
+    .ms-careers-role {
+        grid-template-columns:
+            48px 1fr;
+
+        gap:
+            19px 20px;
+    }
+
+    .ms-careers-responsibilities {
+        grid-column:
+            2;
+    }
+
+    .ms-careers-role-footer {
+        grid-column:
+            2;
+    }
+
+
+    /* CONTACT */
+
+    .ms-careers-contact-panel {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        text-align: center;
+    }
+
+    .ms-careers-contact-copy {
+        margin-inline: auto;
+    }
+
+    .ms-careers-email-btn {
+        width: 100%;
+        min-width: 0;
+
+        max-width: 520px;
+
+        margin-inline: auto;
+
+        text-align: left;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .ms-careers-container {
+        width:
+            calc(100% - 30px);
+    }
+
+    .ms-careers-hero {
+        padding:
+            55px 0 62px;
+    }
+
+    .ms-careers-grid-bg {
+        background-size:
+            72px 72px;
+    }
+
+    .ms-careers-geometry {
+        opacity: 0.1;
+
+        right: -18px;
+    }
+
+
+    /* HERO */
+
+    .ms-careers-hero-copy h1 {
+        font-size:
+            clamp(
+                2.05rem,
+                10vw,
+                2.8rem
+            );
+    }
+
+    .ms-careers-hero-copy > p {
+        font-size: 0.86rem;
+    }
+
+    .ms-careers-actions {
+        flex-direction: column;
+    }
+
+    .ms-careers-primary-btn,
+    .ms-careers-secondary-btn {
+        width: 100%;
+    }
+
+    .ms-careers-hero-note {
+        width: 100%;
+    }
+
+
+    /* BOARD */
+
+    .ms-careers-opportunity-board {
+        padding: 22px;
+
+        border-radius: 21px;
+    }
+
+
+    /* ROLES */
+
+    .ms-careers-roles-section {
+        padding:
+            72px 0;
+    }
+
+    .ms-careers-job-group {
+        margin-top: 70px;
+
+        padding-top: 65px;
+    }
+
+    .ms-careers-group-heading {
+        margin-bottom: 30px;
+    }
+
+    .ms-careers-group-heading h2 {
+        font-size: 1.75rem;
+    }
+
+    .ms-careers-group-heading > p {
+        font-size: 0.81rem;
+    }
+
+
+    /* ROLE */
+
+    .ms-careers-role {
+        grid-template-columns:
+            1fr;
+
+        gap: 17px;
+
+        padding: 23px;
+
+        border-radius: 19px;
+    }
+
+    .ms-careers-role-number {
+        width: 40px;
+        height: 40px;
+    }
+
+    .ms-careers-role-main,
+    .ms-careers-responsibilities,
+    .ms-careers-role-footer {
+        grid-column: auto;
+    }
+
+    .ms-careers-role-main h3 {
+        font-size: 1.13rem;
+    }
+
+    .ms-careers-role-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .ms-careers-apply {
+        width: 100%;
+    }
+
+
+    /* CONTACT */
+
+    .ms-careers-contact {
+        padding:
+            10px 0 70px;
+    }
+
+    .ms-careers-contact-panel {
+        padding:
+            26px 22px;
+
+        border-radius: 20px;
+    }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 480px) {
+
+    .ms-careers-container {
+        width:
+            calc(100% - 24px);
+    }
+
+    .ms-careers-hero-copy h1 {
+        font-size: 1.95rem;
+    }
+
+    .ms-careers-board-header {
+        flex-direction: column;
+    }
+
+    .ms-careers-board-row {
+        grid-template-columns:
+            27px 1fr 27px;
+
+        padding: 12px;
+    }
+
+    .ms-careers-board-row strong {
+        font-size: 0.65rem;
+    }
+
+    .ms-careers-board-bottom {
+        flex-wrap: wrap;
+    }
+
+    .ms-careers-role {
+        padding: 20px;
+    }
+
+    .ms-careers-role-tags span {
+        font-size: 0.52rem;
+    }
+
+    .ms-careers-responsibilities li {
+        font-size: 0.7rem;
+    }
+
+    .ms-careers-meta {
+        display: grid;
+
+        grid-template-columns:
+            1fr 1fr;
+
+        width: 100%;
+
+        gap: 14px;
+    }
+
+    .ms-careers-email-btn {
+        padding: 14px;
+    }
+
+    .ms-careers-email-btn strong {
+        font-size: 0.59rem;
+    }
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+========================================================== */
+
+@media (max-width: 350px) {
+
+    .ms-careers-hero-copy h1 {
+        font-size: 1.76rem;
+    }
+
+    .ms-careers-meta {
+        grid-template-columns: 1fr;
+    }
+
+    .ms-careers-board-row strong {
+        font-size: 0.61rem;
+    }
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+.ms-careers-page a:focus-visible,
+.ms-careers-board-row:focus-visible {
+    outline:
+        3px solid
+        rgba(40, 120, 235, 0.38);
+
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ms-careers-primary-btn,
+    .ms-careers-secondary-btn,
+    .ms-careers-board-row,
+    .ms-careers-role,
+    .ms-careers-apply,
+    .ms-careers-email-btn {
+        transition: none !important;
+    }
+}

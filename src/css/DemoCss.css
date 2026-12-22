@@ -1,0 +1,1779 @@
+/* ==========================================================
+   MINDSPARK - REAL TIME PROJECTS
+========================================================== */
+
+.ms-project-section {
+    --project-yellow: #ffc907;
+    --project-yellow-soft: #fff4ba;
+
+    --project-blue: #2878eb;
+    --project-blue-deep: #174ea6;
+    --project-blue-soft: #eaf3ff;
+
+    --project-purple: #7758f6;
+    --project-purple-soft: #f0ecff;
+
+    --project-teal: #18ad9f;
+    --project-teal-soft: #e6f8f5;
+
+    --project-dark: #14161c;
+    --project-text: #454a54;
+    --project-muted: #777d88;
+
+    --project-border: #e1e5ec;
+
+    position: relative;
+
+    width: 100%;
+
+    padding: 105px 0 90px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            125deg,
+            #fffdf6 0%,
+            #ffffff 35%,
+            #f7faff 72%,
+            #f1f5ff 100%
+        );
+}
+
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.ms-project-container {
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+
+    max-width: 1240px;
+
+    min-width: 0;
+}
+
+
+/* ==========================================================
+   BACKGROUND GRID
+========================================================== */
+
+.ms-project-grid {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    opacity: 0.28;
+
+    background-image:
+        linear-gradient(
+            rgba(30, 66, 116, 0.045) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(30, 66, 116, 0.045) 1px,
+            transparent 1px
+        );
+
+    background-size: 105px 105px;
+
+    mask-image:
+        linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.15)
+        );
+}
+
+
+/* ==========================================================
+   BACKGROUND GLOWS
+========================================================== */
+
+.ms-project-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.ms-project-glow-blue {
+    width: 460px;
+    height: 460px;
+
+    right: -240px;
+    top: -170px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(40, 120, 235, 0.2),
+            transparent 70%
+        );
+}
+
+.ms-project-glow-yellow {
+    width: 450px;
+    height: 450px;
+
+    left: -230px;
+    bottom: -220px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 201, 7, 0.21),
+            transparent 70%
+        );
+}
+
+
+/* ==========================================================
+   DECORATIVE SHAPE
+========================================================== */
+
+.ms-project-decoration {
+    position: absolute;
+
+    left: 4%;
+    top: 55px;
+
+    width: 130px;
+    height: 100px;
+
+    opacity: 0.21;
+
+    pointer-events: none;
+}
+
+.ms-project-decoration span {
+    position: absolute;
+
+    display: block;
+}
+
+.ms-project-decoration .shape-yellow {
+    width: 65px;
+    height: 65px;
+
+    background:
+        var(--project-yellow);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-project-decoration .shape-blue {
+    width: 65px;
+    height: 65px;
+
+    left: 65px;
+
+    background:
+        var(--project-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            100% 100%
+        );
+}
+
+.ms-project-decoration .shape-purple {
+    width: 45px;
+    height: 45px;
+
+    top: 38px;
+    left: 42px;
+
+    border-radius: 50%;
+
+    background:
+        var(--project-purple);
+}
+
+
+/* ==========================================================
+   SPARKS
+========================================================== */
+
+.ms-project-spark {
+    position: absolute;
+
+    pointer-events: none;
+}
+
+.ms-project-spark.spark-one {
+    right: 5%;
+    bottom: 80px;
+
+    color:
+        rgba(255, 201, 7, 0.32);
+
+    font-size: 43px;
+}
+
+.ms-project-spark.spark-two {
+    left: 3%;
+    top: 47%;
+
+    color:
+        rgba(40, 120, 235, 0.12);
+
+    font-size: 35px;
+}
+
+
+/* ==========================================================
+   MAIN LAYOUT
+========================================================== */
+
+.ms-project-layout {
+    width: 100%;
+
+    max-width: 100%;
+
+    min-width: 0;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(300px, 0.65fr)
+        minmax(0, 1.35fr);
+
+    gap: 58px;
+
+    align-items: center;
+}
+
+
+/* ==========================================================
+   LEFT INTRO
+========================================================== */
+
+.ms-project-intro {
+    position: relative;
+
+    min-width: 0;
+}
+
+
+/* ==========================================================
+   KICKER
+========================================================== */
+
+.ms-project-kicker {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 12px;
+
+    color: #917100;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.66rem;
+    font-weight: 850;
+
+    letter-spacing: 0.14em;
+}
+
+.ms-project-kicker > span {
+    width: 21px;
+    height: 3px;
+
+    border-radius: 100px;
+
+    background:
+        var(--project-yellow);
+}
+
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.ms-project-intro h2 {
+    margin: 0;
+
+    color:
+        var(--project-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2.4rem,
+            4vw,
+            3.6rem
+        );
+
+    font-weight: 800;
+
+    line-height: 1.08;
+
+    letter-spacing:
+        -0.045em;
+}
+
+.ms-project-intro h2 span {
+    display: block;
+
+    color:
+        var(--project-blue);
+}
+
+
+/* ==========================================================
+   DESCRIPTION
+========================================================== */
+
+.ms-project-intro > p {
+    max-width: 410px;
+
+    margin:
+        20px 0 0;
+
+    color:
+        var(--project-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.88rem;
+
+    line-height: 1.75;
+}
+
+
+/* ==========================================================
+   PROJECT MESSAGE
+========================================================== */
+
+.ms-project-message {
+    max-width: 420px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin-top: 29px;
+
+    padding: 17px;
+
+    border:
+        1px solid
+        rgba(40, 120, 235, 0.12);
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            110deg,
+            var(--project-blue-soft),
+            #fffbea
+        );
+}
+
+.ms-project-message-icon {
+    width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    background:
+        var(--project-yellow);
+
+    color:
+        var(--project-blue-deep);
+
+    font-size: 1rem;
+}
+
+.ms-project-message span {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color:
+        #8e730b;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.52rem;
+    font-weight: 850;
+
+    letter-spacing: 0.09em;
+}
+
+.ms-project-message strong {
+    display: block;
+
+    color:
+        var(--project-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+
+/* ==========================================================
+   META
+========================================================== */
+
+.ms-project-meta {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 28px;
+}
+
+.ms-project-meta > div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+.ms-project-meta strong {
+    color:
+        var(--project-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.ms-project-meta div:last-child strong {
+    color:
+        var(--project-teal);
+
+    font-size: 0.75rem;
+
+    letter-spacing: 0.08em;
+}
+
+.ms-project-meta span:not(.ms-project-meta-line) {
+    color:
+        #9499a3;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.56rem;
+}
+
+.ms-project-meta-line {
+    width: 1px;
+    height: 34px;
+
+    background:
+        #daddE3;
+}
+
+
+/* ==========================================================
+   SLIDER AREA
+========================================================== */
+
+.ms-project-slider-area {
+    position: relative;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    min-width: 0;
+}
+
+
+/* ==========================================================
+   TOP SLIDER LABEL
+========================================================== */
+
+.ms-project-slider-label {
+    position: absolute;
+
+    z-index: 10;
+
+    top: -12px;
+    left: 21px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding:
+        8px 11px;
+
+    border-radius: 100px;
+
+    background:
+        #ffffff;
+
+    color:
+        #50555e;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.61rem;
+    font-weight: 700;
+
+    box-shadow:
+        0 8px 24px
+        rgba(25, 44, 73, 0.11);
+}
+
+.ms-project-slider-label > span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        var(--project-purple);
+}
+
+
+/* ==========================================================
+   SWIPER
+========================================================== */
+
+.ms-project-swiper {
+    width: 100%;
+
+    max-width: 100%;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    padding:
+        26px 5px 52px !important;
+}
+
+
+/*
+   Scoped only to this Swiper.
+*/
+
+.ms-project-swiper
+.swiper-slide {
+    width: 100%;
+
+    max-width: 100%;
+
+    min-width: 0;
+
+    height: auto;
+}
+
+
+/* ==========================================================
+   PROJECT CARD
+========================================================== */
+
+.ms-project-card {
+    position: relative;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    height: 100%;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    padding: 11px;
+
+    border:
+        1px solid
+        var(--project-border);
+
+    border-radius: 22px;
+
+    background:
+        rgba(255, 255, 255, 0.92);
+
+    box-shadow:
+        0 16px 40px
+        rgba(22, 43, 75, 0.09);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.ms-project-card:hover {
+    transform:
+        translateY(-7px);
+
+    box-shadow:
+        0 25px 55px
+        rgba(22, 43, 75, 0.14);
+}
+
+
+/* ==========================================================
+   CARD COLOR BORDER
+========================================================== */
+
+.ms-project-card.yellow:hover {
+    border-color:
+        rgba(255, 201, 7, 0.58);
+}
+
+.ms-project-card.blue:hover {
+    border-color:
+        rgba(40, 120, 235, 0.45);
+}
+
+.ms-project-card.purple:hover {
+    border-color:
+        rgba(119, 88, 246, 0.45);
+}
+
+.ms-project-card.teal:hover {
+    border-color:
+        rgba(24, 173, 159, 0.45);
+}
+
+
+/* ==========================================================
+   PROJECT NUMBER
+========================================================== */
+
+.ms-project-number {
+    position: absolute;
+
+    z-index: 9;
+
+    top: 23px;
+    right: 23px;
+
+    width: 38px;
+    height: 29px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 100px;
+
+    background:
+        rgba(255, 255, 255, 0.92);
+
+    color:
+        var(--project-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.58rem;
+    font-weight: 850;
+
+    box-shadow:
+        0 7px 18px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+/* ==========================================================
+   MEDIA
+========================================================== */
+
+.ms-project-media {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 300px;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        #eef2f7;
+}
+
+.ms-project-media img,
+.ms-project-media video {
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 300px;
+    max-height: 390px;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.55s ease;
+}
+
+.ms-project-card:hover
+.ms-project-media img,
+.ms-project-card:hover
+.ms-project-media video {
+    transform:
+        scale(1.035);
+}
+
+
+/* ==========================================================
+   MEDIA OVERLAY
+========================================================== */
+
+.ms-project-media-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(10, 17, 29, 0.58),
+            rgba(10, 17, 29, 0.03) 48%,
+            transparent 68%
+        );
+}
+
+
+/* ==========================================================
+   MEDIA TAG
+========================================================== */
+
+.ms-project-media-tag {
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    padding:
+        6px 9px;
+
+    border-radius: 100px;
+
+    background:
+        rgba(255, 255, 255, 0.92);
+
+    color:
+        #4d525b;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.49rem;
+    font-weight: 850;
+
+    letter-spacing: 0.08em;
+
+    backdrop-filter:
+        blur(7px);
+}
+
+.ms-project-media-tag > span {
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+}
+
+
+/* DYNAMIC DOT */
+
+.ms-project-card.yellow
+.ms-project-media-tag > span {
+    background:
+        var(--project-yellow);
+}
+
+.ms-project-card.blue
+.ms-project-media-tag > span {
+    background:
+        var(--project-blue);
+}
+
+.ms-project-card.purple
+.ms-project-media-tag > span {
+    background:
+        var(--project-purple);
+}
+
+.ms-project-card.teal
+.ms-project-media-tag > span {
+    background:
+        var(--project-teal);
+}
+
+
+/* ==========================================================
+   MEDIA BOTTOM TEXT
+========================================================== */
+
+.ms-project-media-bottom {
+    position: absolute;
+
+    left: 17px;
+    bottom: 17px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+
+    pointer-events: none;
+}
+
+.ms-project-media-bottom > span {
+    color:
+        rgba(255, 255, 255, 0.69);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.48rem;
+    font-weight: 850;
+
+    letter-spacing: 0.11em;
+}
+
+.ms-project-media-bottom strong {
+    color:
+        #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 0.91rem;
+    font-weight: 700;
+
+    text-shadow:
+        0 3px 12px
+        rgba(0, 0, 0, 0.24);
+}
+
+
+/* ==========================================================
+   CARD FOOTER
+========================================================== */
+
+.ms-project-card-footer {
+    min-height: 64px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding:
+        13px 5px 3px;
+}
+
+.ms-project-card-footer span {
+    display: block;
+
+    margin-bottom: 2px;
+
+    color:
+        #9a9fa8;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.48rem;
+    font-weight: 800;
+
+    letter-spacing: 0.1em;
+}
+
+.ms-project-card-footer strong {
+    display: block;
+
+    color:
+        var(--project-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.73rem;
+    font-weight: 700;
+}
+
+
+/* ==========================================================
+   CARD ARROW
+========================================================== */
+
+.ms-project-arrow {
+    width: 31px;
+    height: 31px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background:
+        #f3f4f7;
+
+    color:
+        #7e838d;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.ms-project-card:hover
+.ms-project-arrow {
+    transform:
+        translate(2px, -2px);
+}
+
+
+/* ==========================================================
+   BOTTOM ACCENT
+========================================================== */
+
+.ms-project-card-accent {
+    position: absolute;
+
+    left: 22px;
+    right: 22px;
+    bottom: 0;
+
+    height: 4px;
+
+    border-radius:
+        100px 100px 0 0;
+}
+
+.ms-project-card.yellow
+.ms-project-card-accent {
+    background:
+        var(--project-yellow);
+}
+
+.ms-project-card.blue
+.ms-project-card-accent {
+    background:
+        var(--project-blue);
+}
+
+.ms-project-card.purple
+.ms-project-card-accent {
+    background:
+        var(--project-purple);
+}
+
+.ms-project-card.teal
+.ms-project-card-accent {
+    background:
+        var(--project-teal);
+}
+
+
+/* ==========================================================
+   SWIPER ARROWS
+========================================================== */
+
+.ms-project-swiper
+.swiper-button-prev,
+.ms-project-swiper
+.swiper-button-next {
+    width: 40px;
+    height: 40px;
+
+    border:
+        1px solid
+        rgba(32, 65, 111, 0.13);
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.95);
+
+    color:
+        var(--project-dark);
+
+    box-shadow:
+        0 8px 22px
+        rgba(22, 42, 72, 0.12);
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.ms-project-swiper
+.swiper-button-prev::after,
+.ms-project-swiper
+.swiper-button-next::after {
+    font-size: 0.83rem;
+
+    font-weight: 900;
+}
+
+.ms-project-swiper
+.swiper-button-prev:hover,
+.ms-project-swiper
+.swiper-button-next:hover {
+    background:
+        var(--project-yellow);
+
+    transform:
+        scale(1.05);
+}
+
+
+/* ==========================================================
+   SWIPER PAGINATION
+========================================================== */
+
+.ms-project-swiper
+.swiper-pagination {
+    bottom: 13px !important;
+}
+
+.ms-project-swiper
+.swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+
+    margin:
+        0 4px !important;
+
+    opacity: 1;
+
+    border-radius: 100px;
+
+    background:
+        #d5d9e0 !important;
+
+    transition:
+        width 0.25s ease,
+        background 0.25s ease;
+}
+
+.ms-project-swiper
+.swiper-pagination-bullet-active {
+    width: 30px;
+
+    background:
+        var(--project-yellow) !important;
+}
+
+
+/* ==========================================================
+   AUTOPLAY MESSAGE
+========================================================== */
+
+.ms-project-autoplay {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 7px;
+
+    margin-top: 5px;
+
+    color:
+        #898e98;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.59rem;
+    font-weight: 600;
+}
+
+.ms-project-autoplay > span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        var(--project-teal);
+
+    box-shadow:
+        0 0 0 5px
+        rgba(24, 173, 159, 0.11);
+}
+
+
+/* ==========================================================
+   BOTTOM LINE
+========================================================== */
+
+.ms-project-bottom {
+    display: grid;
+
+    grid-template-columns:
+        minmax(30px, 1fr)
+        auto
+        minmax(30px, 1fr);
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 50px;
+}
+
+.ms-project-bottom > span {
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(40, 120, 235, 0.3),
+            rgba(255, 201, 7, 0.42)
+        );
+}
+
+.ms-project-bottom > span:last-child {
+    transform:
+        scaleX(-1);
+}
+
+.ms-project-bottom p {
+    margin: 0;
+
+    color:
+        var(--project-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.66rem;
+    font-weight: 700;
+
+    letter-spacing: 0.07em;
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .ms-project-section {
+        padding:
+            85px 0 75px;
+    }
+
+    .ms-project-layout {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+    .ms-project-intro {
+        max-width: 720px;
+
+        margin: 0 auto;
+
+        text-align: center;
+    }
+
+    .ms-project-kicker {
+        justify-content: center;
+    }
+
+    .ms-project-intro > p {
+        max-width: 620px;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ms-project-message {
+        margin-left: auto;
+        margin-right: auto;
+
+        text-align: left;
+    }
+
+    .ms-project-meta {
+        justify-content: center;
+    }
+
+    .ms-project-slider-area {
+        max-width: 800px;
+
+        margin: auto;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .ms-project-section {
+        padding:
+            70px 0 65px;
+    }
+
+    .ms-project-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .ms-project-grid {
+        background-size:
+            72px 72px;
+    }
+
+
+    /* HEADING */
+
+    .ms-project-intro h2 {
+        font-size: 2rem;
+    }
+
+    .ms-project-intro > p {
+        font-size: 0.83rem;
+    }
+
+
+    /* MESSAGE */
+
+    .ms-project-message {
+        padding: 14px;
+
+        border-radius: 14px;
+    }
+
+
+    /* SLIDER */
+
+    .ms-project-slider-label {
+        top: -7px;
+        left: 14px;
+
+        font-size: 0.55rem;
+    }
+
+    .ms-project-swiper {
+        padding:
+            28px 0 48px !important;
+    }
+
+    .ms-project-media {
+        min-height: 270px;
+    }
+
+    .ms-project-media img,
+    .ms-project-media video {
+        min-height: 270px;
+        max-height: 340px;
+    }
+
+    .ms-project-card {
+        border-radius: 19px;
+    }
+
+    .ms-project-media {
+        border-radius: 14px;
+    }
+
+    .ms-project-swiper
+    .swiper-button-prev,
+    .ms-project-swiper
+    .swiper-button-next {
+        width: 35px;
+        height: 35px;
+    }
+
+    .ms-project-bottom {
+        margin-top: 32px;
+    }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 520px) {
+
+    .ms-project-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .ms-project-intro h2 {
+        font-size: 1.72rem;
+    }
+
+    .ms-project-kicker {
+        font-size: 0.58rem;
+    }
+
+    .ms-project-message-icon {
+        width: 39px;
+        height: 39px;
+    }
+
+    .ms-project-message strong {
+        font-size: 0.68rem;
+    }
+
+    .ms-project-media {
+        min-height: 245px;
+    }
+
+    .ms-project-media img,
+    .ms-project-media video {
+        min-height: 245px;
+        max-height: 310px;
+    }
+
+    .ms-project-bottom {
+        grid-template-columns:
+            25px 1fr 25px;
+
+        gap: 9px;
+
+        text-align: center;
+    }
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+========================================================== */
+
+@media (max-width: 360px) {
+
+    .ms-project-intro h2 {
+        font-size: 1.58rem;
+    }
+
+    .ms-project-meta {
+        gap: 12px;
+    }
+
+    .ms-project-slider-label {
+        left: 9px;
+    }
+
+    .ms-project-media-tag {
+        font-size: 0.44rem;
+    }
+
+    .ms-project-media-bottom strong {
+        font-size: 0.8rem;
+    }
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+.ms-project-swiper
+.swiper-button-prev:focus-visible,
+.ms-project-swiper
+.swiper-button-next:focus-visible,
+.ms-project-swiper
+.swiper-pagination-bullet:focus-visible {
+    outline:
+        3px solid
+        rgba(40, 120, 235, 0.35);
+
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ms-project-card,
+    .ms-project-media img,
+    .ms-project-media video,
+    .ms-project-arrow,
+    .ms-project-swiper
+    .swiper-button-prev,
+    .ms-project-swiper
+    .swiper-button-next,
+    .ms-project-swiper
+    .swiper-pagination-bullet {
+        transition: none !important;
+    }
+}
+
+
+/* ==========================================================
+   RESPONSIVE PROJECT LAYOUT HARDENING
+   Desktop styles above 991px remain unchanged.
+========================================================== */
+
+@media (min-width: 701px) and (max-width: 991px) {
+
+    .ms-project-container,
+    .ms-project-layout,
+    .ms-project-intro,
+    .ms-project-slider-area,
+    .ms-project-swiper {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .ms-project-container {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+    .ms-project-layout {
+        gap: 32px;
+    }
+
+    .ms-project-slider-area {
+        max-width: 760px;
+    }
+
+    .ms-project-media {
+        min-height: 0;
+        height: clamp(290px, 44vw, 360px);
+        background: #18202c;
+    }
+
+    .ms-project-media img,
+    .ms-project-media video {
+        min-height: 0;
+        max-height: none;
+        object-fit: contain;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .ms-project-section {
+        width: 100%;
+        max-width: 100%;
+        padding: 60px 0;
+    }
+
+    .ms-project-container {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding-right: 14px;
+        padding-left: 14px;
+        box-sizing: border-box;
+    }
+
+    .ms-project-layout,
+    .ms-project-intro,
+    .ms-project-slider-area,
+    .ms-project-swiper {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .ms-project-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+    }
+
+    .ms-project-intro {
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .ms-project-kicker {
+        justify-content: center;
+        margin-bottom: 8px;
+        font-size: 0.6rem;
+    }
+
+    .ms-project-intro h2 {
+        font-size: clamp(1.75rem, 8vw, 1.95rem);
+        line-height: 1.08;
+    }
+
+    .ms-project-intro > p {
+        max-width: 330px;
+        margin: 12px auto 0;
+        font-size: 0.82rem;
+        line-height: 1.6;
+    }
+
+    .ms-project-message {
+        width: 100%;
+        max-width: 380px;
+        gap: 10px;
+        margin: 18px auto 0;
+        padding: 11px 12px;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .ms-project-message-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .ms-project-message span {
+        font-size: 0.48rem;
+    }
+
+    .ms-project-message strong {
+        font-size: 0.7rem;
+    }
+
+    .ms-project-meta {
+        justify-content: center;
+        gap: 16px;
+        margin-top: 18px;
+    }
+
+    .ms-project-meta > div {
+        min-width: 58px;
+        align-items: center;
+    }
+
+    .ms-project-meta-line {
+        height: 30px;
+    }
+
+    .ms-project-slider-area {
+        margin: 0;
+    }
+
+    .ms-project-slider-label {
+        position: static;
+        margin: 0 0 10px;
+        padding: 7px 10px;
+        font-size: 0.54rem;
+        box-shadow: 0 6px 18px rgba(25, 44, 73, 0.09);
+    }
+
+    .ms-project-swiper {
+        padding: 0 0 38px !important;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .ms-project-swiper .swiper-wrapper,
+    .ms-project-swiper .swiper-slide {
+        min-width: 0;
+    }
+
+    .ms-project-swiper .swiper-slide {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .ms-project-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 9px;
+        border-radius: 18px;
+        box-sizing: border-box;
+    }
+
+    .ms-project-card:hover {
+        transform: none;
+    }
+
+    .ms-project-media {
+        width: 100%;
+        height: clamp(230px, 72vw, 310px);
+        min-height: 0;
+        border-radius: 13px;
+        background: #18202c;
+    }
+
+    .ms-project-media img,
+    .ms-project-media video {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        max-height: none;
+        object-fit: contain;
+    }
+
+    .ms-project-number {
+        top: 18px;
+        right: 18px;
+        width: 34px;
+        height: 27px;
+        font-size: 0.53rem;
+    }
+
+    .ms-project-media-tag {
+        top: 13px;
+        left: 13px;
+        padding: 5px 8px;
+        font-size: 0.47rem;
+    }
+
+    .ms-project-media-bottom {
+        left: 14px;
+        bottom: 14px;
+        gap: 3px;
+    }
+
+    .ms-project-media-bottom > span {
+        font-size: 0.47rem;
+    }
+
+    .ms-project-media-bottom strong {
+        font-size: 0.85rem;
+    }
+
+    .ms-project-card-footer {
+        min-height: 0;
+        padding: 10px 5px 5px;
+    }
+
+    .ms-project-arrow {
+        display: none;
+    }
+
+    .ms-project-swiper .swiper-button-prev,
+    .ms-project-swiper .swiper-button-next {
+        display: none;
+    }
+
+    .ms-project-swiper .swiper-pagination {
+        bottom: 7px !important;
+    }
+
+    .ms-project-bottom {
+        margin-top: 24px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .ms-project-section {
+        padding: 56px 0;
+    }
+
+    .ms-project-container {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .ms-project-layout {
+        gap: 22px;
+    }
+
+    .ms-project-bottom {
+        margin-top: 20px;
+    }
+}
+
+
+@media (max-width: 360px) {
+
+    .ms-project-section {
+        padding: 54px 0;
+    }
+
+    .ms-project-container {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .ms-project-intro h2 {
+        font-size: 1.72rem;
+    }
+
+    .ms-project-message {
+        padding: 10px;
+    }
+
+    .ms-project-media {
+        height: clamp(230px, 76vw, 274px);
+    }
+}

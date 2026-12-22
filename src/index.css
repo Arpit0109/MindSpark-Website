@@ -1,0 +1,31 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== PREVENT HORIZONTAL SCROLL ===== */
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* ===== MAIN CONTAINER OFFSET ===== */
+.main-container {
+    margin-top: 0;
+}
+
+/* ===== RESPONSIVE OFFSET ===== */
+@media (max-width: 768px) {
+    .main-container {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-container {
+        margin-top: 0;
+    }
+}

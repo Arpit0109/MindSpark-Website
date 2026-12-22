@@ -1,0 +1,1265 @@
+/* ==========================================================
+   MINDSPARK FOOTER
+========================================================== */
+
+.ms-footer {
+    --footer-yellow: #ffc907;
+    --footer-yellow-soft: #fff4ba;
+
+    --footer-blue: #2878eb;
+    --footer-blue-light: #72aaff;
+
+    --footer-purple: #7758f6;
+    --footer-teal: #18ad9f;
+
+    --footer-dark: #0d1525;
+    --footer-navy: #111d32;
+    --footer-navy-light: #162a49;
+
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    padding: 72px 0 0;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0c1423 0%,
+            #101e34 52%,
+            #142b4b 100%
+        );
+}
+
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.ms-footer-container {
+    position: relative;
+
+    z-index: 5;
+
+    max-width: 1240px;
+}
+
+
+/* ==========================================================
+   GRID BACKGROUND
+========================================================== */
+
+.ms-footer-grid {
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0.08;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.3) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.3) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        95px 95px;
+}
+
+
+/* ==========================================================
+   GLOWS
+========================================================== */
+
+.ms-footer-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.ms-footer-glow-blue {
+    width: 520px;
+    height: 520px;
+
+    left: -300px;
+    bottom: -260px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(40, 120, 235, 0.26),
+            transparent 70%
+        );
+}
+
+.ms-footer-glow-yellow {
+    width: 440px;
+    height: 440px;
+
+    right: -240px;
+    top: -230px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 201, 7, 0.16),
+            transparent 70%
+        );
+}
+
+
+/* ==========================================================
+   DECORATIVE GEOMETRY
+========================================================== */
+
+.ms-footer-decoration {
+    position: absolute;
+
+    right: 5%;
+    bottom: 105px;
+
+    width: 125px;
+    height: 95px;
+
+    opacity: 0.16;
+
+    pointer-events: none;
+}
+
+.ms-footer-decoration span {
+    position: absolute;
+
+    display: block;
+}
+
+.ms-footer-decoration .yellow {
+    width: 62px;
+    height: 62px;
+
+    background:
+        var(--footer-yellow);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-footer-decoration .blue {
+    width: 62px;
+    height: 62px;
+
+    left: 62px;
+
+    background:
+        var(--footer-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            100% 100%
+        );
+}
+
+.ms-footer-decoration .purple {
+    width: 43px;
+    height: 43px;
+
+    left: 41px;
+    top: 36px;
+
+    border-radius: 50%;
+
+    background:
+        var(--footer-purple);
+}
+
+
+/* ==========================================================
+   FOOTER CTA
+========================================================== */
+
+.ms-footer-cta {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+
+    overflow: hidden;
+
+    margin-bottom: 65px;
+
+    padding: 31px 34px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.12);
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(255, 255, 255, 0.09),
+            rgba(255, 255, 255, 0.035)
+        );
+
+    box-shadow:
+        0 20px 55px
+        rgba(0, 0, 0, 0.18);
+
+    backdrop-filter:
+        blur(16px);
+
+    -webkit-backdrop-filter:
+        blur(16px);
+}
+
+
+/* yellow accent */
+
+.ms-footer-cta::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 5px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            var(--footer-yellow),
+            var(--footer-blue)
+        );
+}
+
+
+/* background circle */
+
+.ms-footer-cta::after {
+    content: "";
+
+    position: absolute;
+
+    width: 190px;
+    height: 190px;
+
+    right: 130px;
+    bottom: -140px;
+
+    border-radius: 50%;
+
+    border:
+        35px solid
+        rgba(255, 201, 7, 0.07);
+
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   CTA CONTENT
+========================================================== */
+
+.ms-footer-cta-content {
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+
+    gap: 19px;
+}
+
+.ms-footer-cta-icon {
+    width: 59px;
+    height: 59px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 17px;
+
+    color:
+        var(--footer-blue);
+
+    background:
+        var(--footer-yellow);
+
+    font-size: 1.3rem;
+
+    box-shadow:
+        0 10px 25px
+        rgba(255, 201, 7, 0.17);
+}
+
+.ms-footer-cta-label {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color:
+        var(--footer-yellow);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.55rem;
+    font-weight: 850;
+
+    letter-spacing: 0.13em;
+}
+
+.ms-footer-cta h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            1.35rem,
+            2.1vw,
+            1.85rem
+        );
+
+    font-weight: 720;
+
+    letter-spacing: -0.025em;
+}
+
+.ms-footer-cta p {
+    margin: 6px 0 0;
+
+    color:
+        rgba(255, 255, 255, 0.56);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.76rem;
+
+    line-height: 1.55;
+}
+
+
+/* ==========================================================
+   CTA BUTTON
+========================================================== */
+
+.ms-footer-cta-button {
+    position: relative;
+
+    z-index: 3;
+
+    min-height: 52px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 11px;
+
+    flex-shrink: 0;
+
+    padding:
+        13px 20px;
+
+    border:
+        1px solid
+        var(--footer-yellow);
+
+    border-radius: 12px;
+
+    background:
+        var(--footer-yellow);
+
+    color:
+        #15171c;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.77rem;
+    font-weight: 800;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 6px 0
+        rgba(40, 120, 235, 0.7);
+
+    transition:
+        transform 0.22s ease,
+        box-shadow 0.22s ease,
+        background 0.22s ease;
+}
+
+.ms-footer-cta-button:hover {
+    color:
+        #15171c;
+
+    background:
+        #ffd42d;
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 7px 0
+        rgba(40, 120, 235, 0.8);
+}
+
+.ms-footer-cta-button span {
+    font-size: 1rem;
+
+    transition:
+        transform 0.22s ease;
+}
+
+.ms-footer-cta-button:hover span {
+    transform:
+        translateX(4px);
+}
+
+
+/* ==========================================================
+   MAIN FOOTER GRID
+========================================================== */
+
+.ms-footer-main {
+    display: grid;
+
+    grid-template-columns:
+        1.15fr
+        0.65fr
+        1fr
+        1.25fr;
+
+    gap: 46px;
+
+    padding-bottom: 54px;
+}
+
+
+/* ==========================================================
+   BRAND COLUMN
+========================================================== */
+
+.ms-footer-brand {
+    position: relative;
+}
+
+.ms-footer-logo-link {
+    display: inline-flex;
+
+    text-decoration: none;
+}
+
+.ms-footer-logo-box {
+    width: 108px;
+    height: 108px;
+
+    display: grid;
+    place-items: center;
+
+    margin-bottom: 19px;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    border-radius: 23px;
+
+    background:
+        rgba(255, 255, 255, 0.96);
+
+    box-shadow:
+        0 15px 35px
+        rgba(0, 0, 0, 0.18);
+}
+
+.ms-footer-logo {
+    width: 90px;
+    height: 90px;
+
+    object-fit: contain;
+}
+
+
+/* ==========================================================
+   BRAND COPY
+========================================================== */
+
+.ms-footer-brand-copy > span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color:
+        var(--footer-yellow);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.54rem;
+    font-weight: 850;
+
+    letter-spacing: 0.13em;
+}
+
+.ms-footer-brand-copy h3 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.12rem;
+    font-weight: 700;
+
+    line-height: 1.35;
+}
+
+.ms-footer-brand-copy p {
+    max-width: 300px;
+
+    margin:
+        12px 0 0;
+
+    color:
+        rgba(255, 255, 255, 0.53);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.73rem;
+
+    line-height: 1.67;
+}
+
+
+/* ==========================================================
+   SOCIALS
+========================================================== */
+
+.ms-footer-socials {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin-top: 21px;
+}
+
+.ms-footer-socials a {
+    width: 39px;
+    height: 39px;
+
+    display: grid;
+    place-items: center;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    border-radius: 11px;
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    transition:
+        transform 0.22s ease,
+        background 0.22s ease,
+        border-color 0.22s ease;
+}
+
+.ms-footer-socials a:hover {
+    border-color:
+        rgba(255, 201, 7, 0.45);
+
+    background:
+        rgba(255, 201, 7, 0.12);
+
+    transform:
+        translateY(-3px);
+}
+
+.ms-footer-socials img {
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+}
+
+
+/* ==========================================================
+   COLUMN HEADINGS
+========================================================== */
+
+.ms-footer-column-heading {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 0.87rem;
+    font-weight: 700;
+}
+
+.ms-footer-column-heading > span {
+    width: 18px;
+    height: 3px;
+
+    border-radius: 100px;
+
+    background:
+        var(--footer-yellow);
+}
+
+
+/* ==========================================================
+   QUICK LINKS
+========================================================== */
+
+.ms-footer-links {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.ms-footer-links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding:
+        10px 0;
+
+    border-bottom:
+        1px solid
+        rgba(255, 255, 255, 0.07);
+
+    color:
+        rgba(255, 255, 255, 0.62);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.72rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        color 0.2s ease,
+        padding-left 0.2s ease;
+}
+
+.ms-footer-links a:hover {
+    padding-left: 5px;
+
+    color:
+        var(--footer-yellow);
+}
+
+.ms-footer-links i {
+    color:
+        rgba(255, 255, 255, 0.3);
+
+    font-size: 0.7rem;
+
+    font-style: normal;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.ms-footer-links a:hover i {
+    color:
+        var(--footer-yellow);
+
+    transform:
+        translate(2px, -2px);
+}
+
+
+/* ==========================================================
+   CONTACT LIST
+========================================================== */
+
+.ms-footer-contact-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 17px;
+}
+
+.ms-footer-contact {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    color: inherit;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.2s ease;
+}
+
+.ms-footer-contact:hover {
+    transform:
+        translateX(4px);
+}
+
+.ms-footer-contact-icon {
+    width: 39px;
+    height: 39px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+}
+
+.ms-footer-contact-icon.yellow {
+    background:
+        rgba(255, 201, 7, 0.13);
+}
+
+.ms-footer-contact-icon.blue {
+    background:
+        rgba(40, 120, 235, 0.16);
+}
+
+.ms-footer-contact-icon.teal {
+    background:
+        rgba(24, 173, 159, 0.15);
+}
+
+.ms-footer-contact-icon img {
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+}
+
+.ms-footer-contact small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color:
+        rgba(255, 255, 255, 0.35);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.47rem;
+    font-weight: 850;
+
+    letter-spacing: 0.1em;
+}
+
+.ms-footer-contact strong {
+    display: block;
+
+    color:
+        rgba(255, 255, 255, 0.75);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.68rem;
+    font-weight: 650;
+
+    line-height: 1.4;
+}
+
+.ms-footer-contact:hover strong {
+    color: #ffffff;
+}
+
+
+/* email wrapping */
+
+.ms-footer-email {
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================================
+   ADDRESS
+========================================================== */
+
+.ms-footer-address {
+    margin:
+        0 0 17px;
+
+    color:
+        rgba(255, 255, 255, 0.56);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.7rem;
+
+    line-height: 1.67;
+}
+
+
+/* ==========================================================
+   MAP
+========================================================== */
+
+.ms-footer-map {
+    position: relative;
+
+    width: 100%;
+    height: 145px;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    border-radius: 16px;
+
+    background:
+        rgba(255, 255, 255, 0.06);
+}
+
+.ms-footer-map iframe {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    border: 0;
+
+    filter:
+        saturate(0.8)
+        contrast(0.95);
+}
+
+
+/* ==========================================================
+   PROGRAM STRIP
+========================================================== */
+
+.ms-footer-program-strip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+
+    padding:
+        20px 0;
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.07);
+
+    border-bottom:
+        1px solid
+        rgba(255, 255, 255, 0.07);
+}
+
+.ms-footer-program-strip span {
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.62rem;
+    font-weight: 700;
+}
+
+.ms-footer-program-strip .yellow {
+    color:
+        var(--footer-yellow);
+}
+
+.ms-footer-program-strip .blue {
+    color:
+        var(--footer-blue-light);
+}
+
+.ms-footer-program-strip .purple {
+    color:
+        #aa95ff;
+}
+
+.ms-footer-program-strip .teal {
+    color:
+        #62d8ce;
+}
+
+.ms-footer-program-strip i {
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.2);
+}
+
+
+/* ==========================================================
+   FOOTER BOTTOM
+========================================================== */
+
+.ms-footer-bottom {
+    min-height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.ms-footer-bottom p {
+    margin: 0;
+
+    color:
+        rgba(255, 255, 255, 0.38);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.61rem;
+}
+
+.ms-footer-bottom-brand {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color:
+        rgba(255, 255, 255, 0.48);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.6rem;
+    font-weight: 650;
+}
+
+.ms-footer-status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        var(--footer-teal);
+
+    box-shadow:
+        0 0 0 5px
+        rgba(24, 173, 159, 0.1);
+}
+
+
+/* ==========================================================
+   LARGE TABLET
+========================================================== */
+
+@media (max-width: 1100px) {
+
+    .ms-footer-main {
+        grid-template-columns:
+            1fr 1fr;
+
+        gap:
+            45px 55px;
+    }
+
+    .ms-footer-brand-copy p {
+        max-width: 430px;
+    }
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .ms-footer {
+        padding-top: 55px;
+    }
+
+    .ms-footer-container {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+
+
+    /* CTA */
+
+    .ms-footer-cta {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 25px;
+
+        margin-bottom: 48px;
+    }
+
+    .ms-footer-cta-button {
+        width: 100%;
+    }
+
+
+    /* MAIN */
+
+    .ms-footer-main {
+        grid-template-columns:
+            1fr 1fr;
+
+        gap:
+            40px 28px;
+    }
+
+
+    /* MAP */
+
+    .ms-footer-map {
+        height: 160px;
+    }
+
+
+    /* BOTTOM */
+
+    .ms-footer-bottom {
+        flex-direction: column;
+
+        justify-content: center;
+
+        padding: 23px 0;
+
+        text-align: center;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 560px) {
+
+    .ms-footer-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .ms-footer-cta {
+        padding:
+            22px 19px;
+
+        border-radius: 19px;
+    }
+
+    .ms-footer-cta-content {
+        align-items: flex-start;
+    }
+
+    .ms-footer-cta-icon {
+        width: 48px;
+        height: 48px;
+
+        border-radius: 14px;
+    }
+
+    .ms-footer-cta h2 {
+        font-size: 1.27rem;
+    }
+
+    .ms-footer-cta p {
+        font-size: 0.7rem;
+    }
+
+
+    /* SINGLE COLUMN */
+
+    .ms-footer-main {
+        grid-template-columns: 1fr;
+
+        gap: 38px;
+    }
+
+    .ms-footer-brand {
+        text-align: center;
+    }
+
+    .ms-footer-logo-link {
+        display: flex;
+
+        justify-content: center;
+    }
+
+    .ms-footer-logo-box {
+        margin:
+            0 auto 18px;
+    }
+
+    .ms-footer-brand-copy p {
+        max-width: 360px;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ms-footer-socials {
+        justify-content: center;
+    }
+
+
+    /* PROGRAM STRIP */
+
+    .ms-footer-program-strip {
+        flex-wrap: wrap;
+
+        gap:
+            9px 12px;
+
+        padding:
+            18px 10px;
+    }
+
+    .ms-footer-program-strip span {
+        font-size: 0.57rem;
+    }
+
+    .ms-footer-program-strip i {
+        display: none;
+    }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 360px) {
+
+    .ms-footer-cta-content {
+        gap: 12px;
+    }
+
+    .ms-footer-cta-icon {
+        width: 43px;
+        height: 43px;
+    }
+
+    .ms-footer-cta h2 {
+        font-size: 1.15rem;
+    }
+
+    .ms-footer-logo-box {
+        width: 95px;
+        height: 95px;
+    }
+
+    .ms-footer-logo {
+        width: 78px;
+        height: 78px;
+    }
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+.ms-footer a:focus-visible {
+    outline:
+        3px solid
+        rgba(255, 201, 7, 0.5);
+
+    outline-offset: 4px;
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ms-footer-cta-button,
+    .ms-footer-cta-button span,
+    .ms-footer-socials a,
+    .ms-footer-links a,
+    .ms-footer-links i,
+    .ms-footer-contact {
+        transition: none;
+    }
+}

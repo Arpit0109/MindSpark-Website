@@ -1,0 +1,1329 @@
+/* ==========================================================
+   MINDSPARK - INSIDE THE SPARK GALLERY
+========================================================== */
+
+.ms-gallery-section {
+    --gallery-yellow: #ffc907;
+    --gallery-yellow-soft: #fff4bc;
+
+    --gallery-blue: #2878eb;
+    --gallery-blue-deep: #174ea6;
+    --gallery-blue-soft: #eaf3ff;
+
+    --gallery-purple: #7758f6;
+    --gallery-purple-soft: #f0ecff;
+
+    --gallery-teal: #18ad9f;
+
+    --gallery-dark: #14161c;
+    --gallery-text: #454a54;
+    --gallery-muted: #7a7f89;
+    --gallery-border: #e1e5ec;
+
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    padding: 110px 0 95px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f7faff 42%,
+            #ffffff 68%,
+            #fff9e5 100%
+        );
+}
+
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.ms-gallery-main-container {
+    position: relative;
+
+    z-index: 5;
+
+    max-width: 1240px;
+}
+
+
+/* ==========================================================
+   GRID
+========================================================== */
+
+.ms-gallery-grid {
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0.28;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(34, 70, 120, 0.045) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(34, 70, 120, 0.045) 1px,
+            transparent 1px
+        );
+
+    background-size: 108px 108px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.78),
+            rgba(0, 0, 0, 0.08)
+        );
+}
+
+
+/* ==========================================================
+   GLOWS
+========================================================== */
+
+.ms-gallery-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.ms-gallery-glow-blue {
+    width: 500px;
+    height: 500px;
+
+    left: -270px;
+    bottom: -210px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(40, 120, 235, 0.18),
+            transparent 70%
+        );
+}
+
+.ms-gallery-glow-yellow {
+    width: 480px;
+    height: 480px;
+
+    right: -240px;
+    top: -180px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 201, 7, 0.23),
+            transparent 70%
+        );
+}
+
+
+/* ==========================================================
+   GEOMETRIC DECORATION
+========================================================== */
+
+.ms-gallery-decoration {
+    position: absolute;
+
+    right: 5%;
+    top: 90px;
+
+    width: 145px;
+    height: 110px;
+
+    opacity: 0.25;
+
+    pointer-events: none;
+}
+
+.ms-gallery-decoration span {
+    position: absolute;
+
+    display: block;
+}
+
+.ms-gallery-decoration .yellow {
+    width: 72px;
+    height: 72px;
+
+    background:
+        var(--gallery-yellow);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-gallery-decoration .blue {
+    width: 72px;
+    height: 72px;
+
+    left: 72px;
+
+    background:
+        var(--gallery-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            100% 100%
+        );
+}
+
+.ms-gallery-decoration .purple {
+    width: 50px;
+    height: 50px;
+
+    left: 48px;
+    top: 43px;
+
+    border-radius: 50%;
+
+    background:
+        var(--gallery-purple);
+}
+
+
+/* ==========================================================
+   SPARKS
+========================================================== */
+
+.ms-gallery-spark {
+    position: absolute;
+
+    pointer-events: none;
+}
+
+.ms-gallery-spark-one {
+    left: 5%;
+    top: 45%;
+
+    color:
+        rgba(40, 120, 235, 0.14);
+
+    font-size: 38px;
+}
+
+.ms-gallery-spark-two {
+    right: 4%;
+    bottom: 80px;
+
+    color:
+        rgba(255, 201, 7, 0.36);
+
+    font-size: 44px;
+}
+
+
+/* ==========================================================
+   HEADING ROW
+========================================================== */
+
+.ms-gallery-heading-row {
+    display: grid;
+
+    grid-template-columns:
+        1fr 0.8fr;
+
+    align-items: end;
+
+    gap: 70px;
+
+    margin-bottom: 50px;
+}
+
+
+/* ==========================================================
+   KICKER
+========================================================== */
+
+.ms-gallery-kicker {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 11px;
+
+    color: #927200;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.67rem;
+    font-weight: 850;
+
+    letter-spacing: 0.14em;
+}
+
+.ms-gallery-kicker > span {
+    width: 21px;
+    height: 3px;
+
+    border-radius: 100px;
+
+    background:
+        var(--gallery-yellow);
+}
+
+
+/* ==========================================================
+   HEADING
+========================================================== */
+
+.ms-gallery-heading h2 {
+    margin: 0;
+
+    color:
+        var(--gallery-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2.1rem,
+            3.8vw,
+            3.15rem
+        );
+
+    font-weight: 790;
+
+    line-height: 1.15;
+
+    letter-spacing:
+        -0.04em;
+}
+
+.ms-gallery-heading h2 span {
+    color:
+        var(--gallery-blue);
+}
+
+
+/* ==========================================================
+   HEADING RIGHT
+========================================================== */
+
+.ms-gallery-heading-copy {
+    padding-bottom: 4px;
+}
+
+.ms-gallery-heading-copy > p {
+    max-width: 510px;
+
+    margin: 0;
+
+    color:
+        var(--gallery-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.88rem;
+
+    line-height: 1.72;
+}
+
+
+/* ==========================================================
+   META
+========================================================== */
+
+.ms-gallery-meta {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 17px;
+
+    color:
+        #8d929d;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.62rem;
+}
+
+.ms-gallery-meta strong {
+    color:
+        var(--gallery-dark);
+
+    font-weight: 700;
+}
+
+.ms-gallery-live-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        var(--gallery-teal);
+
+    box-shadow:
+        0 0 0 5px
+        rgba(24, 173, 159, 0.11);
+}
+
+.ms-gallery-divider {
+    width: 1px;
+    height: 13px;
+
+    background:
+        #d7dbe2;
+}
+
+
+/* ==========================================================
+   GALLERY EXPERIENCE
+========================================================== */
+
+.ms-gallery-experience {
+    display: grid;
+
+    grid-template-columns:
+        44px minmax(0, 1fr) 44px;
+
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+/* ==========================================================
+   SIDE LABEL
+========================================================== */
+
+.ms-gallery-side-label {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 6px;
+
+    writing-mode:
+        vertical-rl;
+
+    transform:
+        rotate(180deg);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    letter-spacing:
+        0.13em;
+}
+
+.ms-gallery-side-label span {
+    color:
+        #a5aab3;
+
+    font-size: 0.54rem;
+    font-weight: 700;
+}
+
+.ms-gallery-side-label strong {
+    color:
+        var(--gallery-blue);
+
+    font-size: 0.62rem;
+    font-weight: 850;
+}
+
+
+/* ==========================================================
+   SIDE COUNTER
+========================================================== */
+
+.ms-gallery-side-counter {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color:
+        #a1a6b0;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.58rem;
+}
+
+.ms-gallery-side-counter strong {
+    color:
+        var(--gallery-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 0.95rem;
+}
+
+.ms-gallery-side-counter span {
+    width: 1px;
+    height: 34px;
+
+    background:
+        #d8dce3;
+}
+
+
+/* ==========================================================
+   SLIDER WRAPPER
+========================================================== */
+
+.ms-gallery-slider-wrap {
+    width: 100%;
+
+    min-width: 0;
+}
+
+
+/* ==========================================================
+   SWIPER
+========================================================== */
+
+.ms-gallery-swiper {
+    width: 100%;
+
+    padding:
+        20px 0 54px !important;
+
+    overflow: visible;
+}
+
+
+/*
+   IMPORTANT:
+   Scoped to this gallery only.
+   It won't alter other Swipers on the website.
+*/
+
+.ms-gallery-swiper
+.swiper-slide {
+    height: auto;
+
+    opacity: 0.48;
+
+    transform:
+        scale(0.94);
+
+    transition:
+        opacity 0.45s ease,
+        transform 0.45s ease;
+}
+
+.ms-gallery-swiper
+.swiper-slide-active {
+    opacity: 1;
+
+    transform:
+        scale(1);
+}
+
+
+/* ==========================================================
+   GALLERY CARD
+========================================================== */
+
+.ms-gallery-card {
+    position: relative;
+
+    height: 100%;
+
+    padding: 15px;
+
+    border:
+        1px solid
+        rgba(29, 58, 100, 0.1);
+
+    border-radius: 28px;
+
+    background:
+        rgba(255, 255, 255, 0.92);
+
+    box-shadow:
+        0 24px 60px
+        rgba(25, 48, 83, 0.13);
+
+    backdrop-filter:
+        blur(10px);
+
+    -webkit-backdrop-filter:
+        blur(10px);
+}
+
+
+/* ==========================================================
+   MOMENT NUMBER
+========================================================== */
+
+.ms-gallery-number {
+    position: absolute;
+
+    z-index: 10;
+
+    top: 29px;
+    right: 29px;
+
+    display: flex;
+    align-items: baseline;
+
+    gap: 6px;
+
+    padding:
+        7px 10px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.45);
+
+    border-radius: 100px;
+
+    background:
+        rgba(255, 255, 255, 0.91);
+
+    box-shadow:
+        0 7px 20px
+        rgba(0, 0, 0, 0.09);
+
+    backdrop-filter:
+        blur(8px);
+}
+
+.ms-gallery-number span {
+    color:
+        #989da6;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.49rem;
+    font-weight: 850;
+
+    letter-spacing: 0.1em;
+}
+
+.ms-gallery-number strong {
+    color:
+        var(--gallery-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 0.76rem;
+}
+
+
+/* ==========================================================
+   MEDIA FRAME
+========================================================== */
+
+.ms-gallery-media-frame {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 380px;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #edf3ff,
+            #fff9dd
+        );
+}
+
+
+/* ==========================================================
+   MEDIA
+========================================================== */
+
+.ms-gallery-media {
+    width: 100%;
+
+    height: auto;
+
+    max-height: 520px;
+
+    display: block;
+
+    object-fit: contain;
+
+    object-position: center;
+
+    transition:
+        transform 4.8s ease;
+}
+
+
+/* subtle motion only on active image */
+
+.ms-gallery-swiper
+.swiper-slide-active
+.ms-gallery-media {
+    transform:
+        scale(1.025);
+}
+
+
+/* ==========================================================
+   IMAGE OVERLAY
+========================================================== */
+
+.ms-gallery-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(11, 18, 30, 0.5) 0%,
+            rgba(11, 18, 30, 0.03) 38%,
+            transparent 65%
+        );
+}
+
+
+/* ==========================================================
+   IMAGE BADGE
+========================================================== */
+
+.ms-gallery-image-badge {
+    position: absolute;
+
+    left: 18px;
+    top: 18px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding:
+        8px 11px;
+
+    border-radius: 100px;
+
+    background:
+        rgba(255, 255, 255, 0.92);
+
+    color:
+        #3f444d;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.6rem;
+    font-weight: 750;
+
+    box-shadow:
+        0 7px 18px
+        rgba(0, 0, 0, 0.08);
+
+    backdrop-filter:
+        blur(8px);
+}
+
+.ms-gallery-image-badge span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        var(--gallery-purple);
+}
+
+
+/* ==========================================================
+   IMAGE CAPTION
+========================================================== */
+
+.ms-gallery-image-caption {
+    position: absolute;
+
+    left: 22px;
+    bottom: 21px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    pointer-events: none;
+}
+
+.ms-gallery-image-caption span {
+    color:
+        rgba(255, 255, 255, 0.72);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.54rem;
+    font-weight: 800;
+
+    letter-spacing: 0.1em;
+}
+
+.ms-gallery-image-caption strong {
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.15rem;
+    font-weight: 700;
+
+    text-shadow:
+        0 3px 14px
+        rgba(0, 0, 0, 0.28);
+}
+
+
+/* ==========================================================
+   CARD FOOTER
+========================================================== */
+
+.ms-gallery-card-footer {
+    min-height: 53px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding:
+        12px 5px 0;
+}
+
+.ms-gallery-footer-left {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+}
+
+.ms-gallery-small-line {
+    width: 26px;
+    height: 3px;
+
+    border-radius: 100px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--gallery-yellow),
+            var(--gallery-blue)
+        );
+}
+
+.ms-gallery-footer-left p {
+    margin: 0;
+
+    color:
+        var(--gallery-text);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.67rem;
+    font-weight: 650;
+}
+
+.ms-gallery-position {
+    color:
+        #9a9fa9;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.62rem;
+    font-weight: 650;
+}
+
+
+/* ==========================================================
+   SWIPER ARROWS
+========================================================== */
+
+.ms-gallery-swiper
+.swiper-button-prev,
+.ms-gallery-swiper
+.swiper-button-next {
+    width: 43px;
+    height: 43px;
+
+    border:
+        1px solid
+        rgba(31, 62, 107, 0.14);
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.95);
+
+    color:
+        var(--gallery-dark);
+
+    box-shadow:
+        0 9px 25px
+        rgba(20, 42, 75, 0.13);
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.ms-gallery-swiper
+.swiper-button-prev::after,
+.ms-gallery-swiper
+.swiper-button-next::after {
+    font-size: 0.9rem;
+
+    font-weight: 900;
+}
+
+.ms-gallery-swiper
+.swiper-button-prev:hover,
+.ms-gallery-swiper
+.swiper-button-next:hover {
+    border-color:
+        var(--gallery-yellow);
+
+    background:
+        var(--gallery-yellow);
+
+    transform:
+        scale(1.05);
+}
+
+
+/* ==========================================================
+   PAGINATION
+========================================================== */
+
+.ms-gallery-swiper
+.swiper-pagination {
+    bottom: 14px !important;
+}
+
+.ms-gallery-swiper
+.swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+
+    margin: 0 4px !important;
+
+    opacity: 1;
+
+    border-radius: 100px;
+
+    background:
+        #d4d8df !important;
+
+    transition:
+        width 0.25s ease,
+        background 0.25s ease;
+}
+
+.ms-gallery-swiper
+.swiper-pagination-bullet-active {
+    width: 31px;
+
+    background:
+        var(--gallery-yellow) !important;
+}
+
+
+/* ==========================================================
+   BOTTOM BRAND LINE
+========================================================== */
+
+.ms-gallery-bottom {
+    display: grid;
+
+    grid-template-columns:
+        minmax(30px, 1fr)
+        auto
+        minmax(30px, 1fr);
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 40px;
+}
+
+.ms-gallery-bottom > span {
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(40, 120, 235, 0.3),
+            rgba(255, 201, 7, 0.42)
+        );
+}
+
+.ms-gallery-bottom > span:last-child {
+    transform:
+        scaleX(-1);
+}
+
+.ms-gallery-bottom p {
+    margin: 0;
+
+    color:
+        var(--gallery-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.66rem;
+    font-weight: 700;
+
+    letter-spacing: 0.05em;
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .ms-gallery-section {
+        padding:
+            85px 0 78px;
+    }
+
+    .ms-gallery-heading-row {
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+
+        margin-bottom: 37px;
+
+        text-align: center;
+    }
+
+    .ms-gallery-kicker {
+        justify-content: center;
+    }
+
+    .ms-gallery-heading-copy > p {
+        max-width: 650px;
+
+        margin: 0 auto;
+    }
+
+    .ms-gallery-meta {
+        justify-content: center;
+    }
+
+    .ms-gallery-experience {
+        grid-template-columns: 1fr;
+    }
+
+    .ms-gallery-side-label,
+    .ms-gallery-side-counter {
+        display: none;
+    }
+
+    .ms-gallery-decoration {
+        opacity: 0.14;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .ms-gallery-section {
+        padding:
+            70px 0 64px;
+    }
+
+    .ms-gallery-main-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .ms-gallery-grid {
+        background-size:
+            72px 72px;
+    }
+
+
+    /* HEADING */
+
+    .ms-gallery-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .ms-gallery-heading-copy > p {
+        font-size: 0.83rem;
+    }
+
+
+    /* SWIPER */
+
+    .ms-gallery-swiper {
+        padding:
+            9px 0 48px !important;
+    }
+
+    .ms-gallery-swiper
+    .swiper-slide {
+        transform: none;
+
+        opacity: 0.65;
+    }
+
+    .ms-gallery-swiper
+    .swiper-slide-active {
+        transform: none;
+
+        opacity: 1;
+    }
+
+
+    /* CARD */
+
+    .ms-gallery-card {
+        padding: 10px;
+
+        border-radius: 21px;
+    }
+
+    .ms-gallery-media-frame {
+        min-height: 260px;
+
+        border-radius: 15px;
+    }
+
+    .ms-gallery-media {
+        max-height: 390px;
+    }
+
+    .ms-gallery-number {
+        top: 20px;
+        right: 20px;
+    }
+
+    .ms-gallery-image-badge {
+        top: 15px;
+        left: 15px;
+
+        padding:
+            6px 9px;
+
+        font-size: 0.54rem;
+    }
+
+    .ms-gallery-image-caption {
+        left: 16px;
+        bottom: 16px;
+    }
+
+    .ms-gallery-image-caption strong {
+        font-size: 0.96rem;
+    }
+
+    .ms-gallery-image-caption span {
+        font-size: 0.48rem;
+    }
+
+    .ms-gallery-swiper
+    .swiper-button-prev,
+    .ms-gallery-swiper
+    .swiper-button-next {
+        width: 36px;
+        height: 36px;
+    }
+
+    .ms-gallery-card-footer {
+        min-height: 48px;
+    }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 520px) {
+
+    .ms-gallery-main-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .ms-gallery-heading h2 {
+        font-size: 1.65rem;
+    }
+
+    .ms-gallery-meta {
+        font-size: 0.56rem;
+    }
+
+    .ms-gallery-media-frame {
+        min-height: 230px;
+    }
+
+    .ms-gallery-image-caption span {
+        display: none;
+    }
+
+    .ms-gallery-card-footer {
+        padding:
+            10px 3px 0;
+    }
+
+    .ms-gallery-footer-left p {
+        font-size: 0.59rem;
+    }
+
+    .ms-gallery-small-line {
+        width: 20px;
+    }
+
+    .ms-gallery-bottom {
+        margin-top: 28px;
+
+        grid-template-columns:
+            25px 1fr 25px;
+
+        gap: 9px;
+
+        text-align: center;
+    }
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+========================================================== */
+
+@media (max-width: 360px) {
+
+    .ms-gallery-heading h2 {
+        font-size: 1.52rem;
+    }
+
+    .ms-gallery-meta {
+        flex-wrap: wrap;
+    }
+
+    .ms-gallery-divider {
+        display: none;
+    }
+
+    .ms-gallery-image-badge {
+        display: none;
+    }
+
+    .ms-gallery-number {
+        top: 17px;
+        right: 17px;
+    }
+
+    .ms-gallery-position {
+        display: none;
+    }
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+.ms-gallery-swiper
+.swiper-button-prev:focus-visible,
+.ms-gallery-swiper
+.swiper-button-next:focus-visible,
+.ms-gallery-swiper
+.swiper-pagination-bullet:focus-visible {
+    outline:
+        3px solid
+        rgba(40, 120, 235, 0.35);
+
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ms-gallery-swiper
+    .swiper-slide,
+    .ms-gallery-media,
+    .ms-gallery-swiper
+    .swiper-button-prev,
+    .ms-gallery-swiper
+    .swiper-button-next,
+    .ms-gallery-swiper
+    .swiper-pagination-bullet {
+        transition: none !important;
+    }
+}

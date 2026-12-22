@@ -1,0 +1,32 @@
+/* ===== MAIN CONTENT WRAPPER ===== */
+.main-content {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* ===== SECTION SPACING ===== */
+/* gives equal spacing between all sections */
+.main-content>* {
+    margin-bottom: 40px;
+}
+
+/* remove extra space from last element */
+.main-content>*:last-child {
+    margin-bottom: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .main-content>* {
+        margin-bottom: 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .main-content>* {
+        margin-bottom: 20px;
+    }
+}

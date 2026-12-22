@@ -1,0 +1,1218 @@
+/* ==========================================================
+   MINDSPARK - OUR IMPACT
+========================================================== */
+
+.ms-impact-section {
+    --impact-yellow: #ffc907;
+    --impact-yellow-soft: #fff4b9;
+
+    --impact-blue: #2878eb;
+    --impact-blue-deep: #174ea6;
+    --impact-blue-soft: #eaf3ff;
+
+    --impact-purple: #7758f6;
+    --impact-purple-soft: #f0ecff;
+
+    --impact-teal: #18ad9f;
+    --impact-teal-soft: #e5f8f5;
+
+    --impact-dark: #14161c;
+    --impact-text: #444852;
+    --impact-muted: #767c87;
+    --impact-border: #e1e6ed;
+
+    position: relative;
+
+    width: 100%;
+
+    padding: 105px 0 95px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            125deg,
+            #ffffff 0%,
+            #f8fbff 44%,
+            #fffdf5 73%,
+            #fff8dc 100%
+        );
+}
+
+
+/* ==========================================================
+   MAIN CONTAINER
+========================================================== */
+
+.ms-impact-container {
+    position: relative;
+
+    z-index: 5;
+
+    max-width: 1240px;
+}
+
+
+/* ==========================================================
+   BACKGROUND GRID
+========================================================== */
+
+.ms-impact-grid {
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0.38;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(28, 62, 108, 0.045) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(28, 62, 108, 0.045) 1px,
+            transparent 1px
+        );
+
+    background-size: 100px 100px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.15)
+        );
+}
+
+
+/* ==========================================================
+   GLOWS
+========================================================== */
+
+.ms-impact-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.ms-impact-glow-blue {
+    width: 450px;
+    height: 450px;
+
+    left: -230px;
+    top: -190px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(61, 137, 245, 0.22),
+            rgba(61, 137, 245, 0.06) 52%,
+            transparent 72%
+        );
+}
+
+.ms-impact-glow-yellow {
+    width: 490px;
+    height: 490px;
+
+    right: -260px;
+    bottom: -220px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 201, 7, 0.25),
+            rgba(255, 201, 7, 0.06) 50%,
+            transparent 72%
+        );
+}
+
+
+/* ==========================================================
+   DECORATIVE SHAPE
+========================================================== */
+
+.ms-impact-decoration {
+    position: absolute;
+
+    right: 7%;
+    top: 75px;
+
+    width: 150px;
+    height: 110px;
+
+    opacity: 0.38;
+
+    pointer-events: none;
+}
+
+.ms-impact-decoration span {
+    position: absolute;
+
+    display: block;
+}
+
+.ms-impact-shape-yellow {
+    width: 75px;
+    height: 75px;
+
+    top: 0;
+    left: 0;
+
+    background: var(--impact-yellow);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-impact-shape-blue {
+    width: 75px;
+    height: 75px;
+
+    left: 75px;
+    top: 0;
+
+    background: var(--impact-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            100% 100%
+        );
+}
+
+.ms-impact-shape-purple {
+    width: 53px;
+    height: 53px;
+
+    top: 43px;
+    left: 50px;
+
+    border-radius: 50%;
+
+    background: var(--impact-purple);
+}
+
+
+/* ==========================================================
+   SMALL STARS
+========================================================== */
+
+.ms-impact-star {
+    position: absolute;
+
+    pointer-events: none;
+}
+
+.ms-impact-star-one {
+    left: 8%;
+    bottom: 80px;
+
+    color:
+        rgba(40, 120, 235, 0.13);
+
+    font-size: 38px;
+}
+
+/* ==========================================================
+   HEADING
+========================================================== */
+
+.ms-impact-heading {
+    position: relative;
+
+    max-width: 710px;
+
+    margin:
+        0 auto 55px;
+
+    text-align: center;
+}
+
+.ms-impact-kicker {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 11px;
+
+    color: #917100;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.67rem;
+    font-weight: 850;
+
+    letter-spacing: 0.14em;
+}
+
+.ms-impact-kicker > span {
+    width: 21px;
+    height: 3px;
+
+    border-radius: 100px;
+
+    background:
+        var(--impact-yellow);
+}
+
+
+/* ==========================================================
+   MAIN HEADING
+========================================================== */
+
+.ms-impact-heading h2 {
+    margin: 0;
+
+    color:
+        var(--impact-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2rem,
+            3.5vw,
+            2.9rem
+        );
+
+    font-weight: 780;
+
+    line-height: 1.2;
+
+    letter-spacing:
+        -0.035em;
+}
+
+.ms-impact-heading h2 span {
+    color:
+        var(--impact-blue);
+}
+
+
+/* ==========================================================
+   HEADING DESCRIPTION
+========================================================== */
+
+.ms-impact-heading > p {
+    max-width: 620px;
+
+    margin:
+        16px auto 0;
+
+    color:
+        var(--impact-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.92rem;
+
+    line-height: 1.7;
+}
+
+
+/* ==========================================================
+   MAIN CONTENT
+========================================================== */
+
+.ms-impact-content {
+    display: grid;
+
+    grid-template-columns:
+        0.85fr 1.15fr;
+
+    align-items: stretch;
+
+    gap: 32px;
+}
+
+
+/* ==========================================================
+   LEFT STORY
+========================================================== */
+
+.ms-impact-story {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 38px;
+
+    border:
+        1px solid
+        rgba(40, 120, 235, 0.12);
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            140deg,
+            #172239 0%,
+            #122a4c 100%
+        );
+
+    box-shadow:
+        0 20px 50px
+        rgba(25, 43, 75, 0.13);
+}
+
+
+/* Decorative corner */
+
+.ms-impact-story::after {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -90px;
+    bottom: -90px;
+
+    border-radius: 50%;
+
+    border:
+        32px solid
+        rgba(255, 201, 7, 0.13);
+}
+
+
+/* ==========================================================
+   STORY LABEL
+========================================================== */
+
+.ms-impact-story-label {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+
+    padding:
+        7px 10px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.12);
+
+    border-radius: 100px;
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    color:
+        rgba(255, 255, 255, 0.7);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.6rem;
+    font-weight: 800;
+
+    letter-spacing: 0.09em;
+}
+
+.ms-impact-story-label > span {
+    color:
+        var(--impact-yellow);
+}
+
+
+/* ==========================================================
+   STORY TITLE
+========================================================== */
+
+.ms-impact-story h3 {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 480px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            1.65rem,
+            2.3vw,
+            2.15rem
+        );
+
+    font-weight: 730;
+
+    line-height: 1.28;
+
+    letter-spacing:
+        -0.025em;
+}
+
+
+/* ==========================================================
+   STORY DESCRIPTION
+========================================================== */
+
+.ms-impact-story > p {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 470px;
+
+    margin:
+        18px 0 0;
+
+    color:
+        rgba(255, 255, 255, 0.63);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.86rem;
+
+    line-height: 1.75;
+}
+
+
+/* ==========================================================
+   PROGRAM TAGS
+========================================================== */
+
+.ms-impact-tags {
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 29px;
+}
+
+.ms-impact-tags span {
+    display: inline-flex;
+    align-items: center;
+
+    padding:
+        7px 11px;
+
+    border-radius: 100px;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.62rem;
+    font-weight: 750;
+}
+
+.ms-impact-tags .yellow {
+    color: #655000;
+
+    background:
+        var(--impact-yellow);
+}
+
+.ms-impact-tags .blue {
+    color: #dcebff;
+
+    background:
+        rgba(40, 120, 235, 0.23);
+
+    border:
+        1px solid
+        rgba(106, 166, 255, 0.3);
+}
+
+.ms-impact-tags .purple {
+    color: #e4ddff;
+
+    background:
+        rgba(119, 88, 246, 0.22);
+
+    border:
+        1px solid
+        rgba(169, 148, 255, 0.28);
+}
+
+.ms-impact-tags .teal {
+    color: #d5fffb;
+
+    background:
+        rgba(24, 173, 159, 0.2);
+
+    border:
+        1px solid
+        rgba(93, 221, 208, 0.23);
+}
+
+
+/* ==========================================================
+   STATISTICS
+========================================================== */
+
+.ms-impact-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* ==========================================================
+   STAT CARD
+========================================================== */
+
+.ms-impact-card {
+    position: relative;
+
+    min-height: 100%;
+
+    overflow: hidden;
+
+    padding: 30px;
+
+    border-radius: 24px;
+
+    transition:
+        transform 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+
+/* YELLOW CARD */
+
+.ms-impact-card.yellow {
+    border:
+        1px solid
+        rgba(218, 171, 0, 0.26);
+
+    background:
+        linear-gradient(
+            145deg,
+            #fffef8,
+            #fff2af
+        );
+}
+
+
+/* BLUE CARD */
+
+.ms-impact-card.blue {
+    border:
+        1px solid
+        rgba(40, 120, 235, 0.18);
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #e9f3ff
+        );
+}
+
+
+/* TOP COLOR ACCENT */
+
+.ms-impact-card::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    top: 0;
+
+    height: 5px;
+}
+
+.ms-impact-card.yellow::before {
+    background:
+        var(--impact-yellow);
+}
+
+.ms-impact-card.blue::before {
+    background:
+        var(--impact-blue);
+}
+
+
+/* BACKGROUND CIRCLE */
+
+.ms-impact-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 170px;
+    height: 170px;
+
+    right: -85px;
+    bottom: -95px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.5);
+
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   CARD HOVER
+========================================================== */
+
+.ms-impact-card:hover {
+    transform:
+        translateY(-8px);
+
+    box-shadow:
+        0 22px 45px
+        rgba(28, 49, 84, 0.12);
+}
+
+
+/* ==========================================================
+   CARD TOP
+========================================================== */
+
+.ms-impact-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    margin-bottom: 26px;
+}
+
+
+/* ==========================================================
+   CARD ICON
+========================================================== */
+
+.ms-impact-icon {
+    width: 58px;
+    height: 58px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 17px;
+
+    background:
+        rgba(255, 255, 255, 0.75);
+
+    box-shadow:
+        0 7px 18px
+        rgba(32, 53, 83, 0.07);
+}
+
+.ms-impact-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.ms-impact-card.yellow
+.ms-impact-icon {
+    color: #806300;
+}
+
+.ms-impact-card.blue
+.ms-impact-icon {
+    color:
+        var(--impact-blue);
+}
+
+
+/* ==========================================================
+   CARD SPARK
+========================================================== */
+
+.ms-impact-card-spark {
+    color:
+        rgba(20, 22, 28, 0.1);
+
+    font-size: 1.8rem;
+}
+
+
+/* ==========================================================
+   COUNTER NUMBER
+========================================================== */
+
+.ms-impact-number {
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+    align-items: flex-start;
+
+    color:
+        var(--impact-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            3.2rem,
+            5vw,
+            4.5rem
+        );
+
+    font-weight: 820;
+
+    line-height: 1;
+
+    letter-spacing:
+        -0.055em;
+}
+
+.ms-impact-number > span {
+    margin:
+        4px 0 0 3px;
+
+    font-size: 0.42em;
+
+    font-weight: 800;
+}
+
+.ms-impact-card.yellow
+.ms-impact-number > span {
+    color:
+        #c59600;
+}
+
+.ms-impact-card.blue
+.ms-impact-number > span {
+    color:
+        var(--impact-blue);
+}
+
+
+/* ==========================================================
+   STAT LABEL
+========================================================== */
+
+.ms-impact-card h3 {
+    position: relative;
+
+    z-index: 2;
+
+    margin:
+        13px 0 8px;
+
+    color:
+        var(--impact-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.04rem;
+    font-weight: 720;
+}
+
+
+/* ==========================================================
+   STAT DESCRIPTION
+========================================================== */
+
+.ms-impact-card > p {
+    position: relative;
+
+    z-index: 2;
+
+    margin: 0;
+
+    color:
+        var(--impact-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.79rem;
+
+    line-height: 1.62;
+}
+
+
+/* ==========================================================
+   CARD BOTTOM LINE
+========================================================== */
+
+.ms-impact-card-line {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    height: 4px;
+
+    margin-top: 28px;
+
+    overflow: hidden;
+
+    border-radius: 100px;
+
+    background:
+        rgba(20, 22, 28, 0.06);
+}
+
+.ms-impact-card-line > span {
+    display: block;
+
+    width: 68%;
+    height: 100%;
+
+    border-radius: inherit;
+}
+
+.ms-impact-card.yellow
+.ms-impact-card-line > span {
+    background:
+        linear-gradient(
+            90deg,
+            var(--impact-yellow),
+            #e3a900
+        );
+}
+
+.ms-impact-card.blue
+.ms-impact-card-line > span {
+    background:
+        linear-gradient(
+            90deg,
+            var(--impact-blue),
+            #75adff
+        );
+}
+
+
+/* ==========================================================
+   BOTTOM MESSAGE
+========================================================== */
+
+.ms-impact-bottom {
+    display: grid;
+
+    grid-template-columns:
+        minmax(40px, 1fr)
+        auto
+        minmax(40px, 1fr);
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 45px;
+}
+
+.ms-impact-bottom-line {
+    width: 100%;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(40, 120, 235, 0.28),
+            rgba(255, 201, 7, 0.4)
+        );
+}
+
+.ms-impact-bottom-line:last-child {
+    transform:
+        scaleX(-1);
+}
+
+.ms-impact-bottom p {
+    margin: 0;
+
+    color:
+        var(--impact-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.7rem;
+    font-weight: 650;
+
+    letter-spacing:
+        0.03em;
+
+    text-align: center;
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .ms-impact-section {
+        padding:
+            85px 0 80px;
+    }
+
+    .ms-impact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .ms-impact-story {
+        text-align: center;
+    }
+
+    .ms-impact-story h3,
+    .ms-impact-story > p {
+        max-width: 650px;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ms-impact-story-label {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ms-impact-tags {
+        justify-content: center;
+    }
+
+    .ms-impact-decoration {
+        opacity: 0.2;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .ms-impact-section {
+        padding:
+            70px 0 65px;
+    }
+
+    .ms-impact-container {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+
+    .ms-impact-grid {
+        background-size:
+            72px 72px;
+    }
+
+
+    /* HEADING */
+
+    .ms-impact-heading {
+        margin-bottom: 32px;
+    }
+
+    .ms-impact-heading h2 {
+        font-size: 1.78rem;
+    }
+
+    .ms-impact-heading > p {
+        font-size: 0.84rem;
+    }
+
+
+    /* STORY */
+
+    .ms-impact-story {
+        padding: 27px 23px;
+
+        border-radius: 20px;
+    }
+
+    .ms-impact-story h3 {
+        font-size: 1.48rem;
+    }
+
+    .ms-impact-story > p {
+        font-size: 0.81rem;
+    }
+
+
+    /* STATS */
+
+    .ms-impact-stats {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 13px;
+    }
+
+    .ms-impact-card {
+        padding: 22px 18px;
+
+        border-radius: 19px;
+    }
+
+    .ms-impact-icon {
+        width: 50px;
+        height: 50px;
+
+        border-radius: 14px;
+    }
+
+    .ms-impact-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .ms-impact-number {
+        font-size:
+            clamp(
+                2.6rem,
+                10vw,
+                3.6rem
+            );
+    }
+
+    .ms-impact-card h3 {
+        font-size: 0.94rem;
+    }
+
+    .ms-impact-card > p {
+        font-size: 0.73rem;
+    }
+
+    .ms-impact-bottom {
+        margin-top: 34px;
+    }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 520px) {
+
+    .ms-impact-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .ms-impact-heading h2 {
+        font-size: 1.65rem;
+    }
+
+    .ms-impact-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .ms-impact-card {
+        min-height: 260px;
+
+        padding: 24px;
+    }
+
+    .ms-impact-number {
+        font-size: 3.4rem;
+    }
+
+    .ms-impact-card > p {
+        max-width: 340px;
+    }
+
+    .ms-impact-bottom {
+        grid-template-columns: 35px 1fr 35px;
+
+        gap: 10px;
+    }
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+========================================================== */
+
+@media (max-width: 360px) {
+
+    .ms-impact-story {
+        padding:
+            24px 18px;
+    }
+
+    .ms-impact-story h3 {
+        font-size: 1.33rem;
+    }
+
+    .ms-impact-tags span {
+        font-size: 0.57rem;
+
+        padding: 6px 8px;
+    }
+
+    .ms-impact-number {
+        font-size: 3rem;
+    }
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+.ms-impact-section *:focus-visible {
+    outline:
+        3px solid
+        rgba(40, 120, 235, 0.32);
+
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ms-impact-card,
+    .ms-impact-icon {
+        transition: none;
+    }
+}

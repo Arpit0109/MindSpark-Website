@@ -1,0 +1,9 @@
+
+/* Extra public-site nav item: keep the existing brand and action buttons from colliding. */
+.ms-desktop-nav .ms-nav-link { white-space: nowrap; }
+@media (min-width: 1101px) and (max-width: 1470px) {
+  .ms-header .ms-desktop-nav,
+  .ms-header .ms-header-actions { display: none; }
+  .ms-header .ms-menu-button { display: flex; }
+  .ms-header .ms-mobile-menu { display: block; }
+}

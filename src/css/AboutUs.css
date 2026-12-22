@@ -1,0 +1,2261 @@
+/* ==========================================================
+   MINDSPARK ABOUT US
+========================================================== */
+
+.ms-about-page {
+    --about-yellow: #ffc907;
+    --about-yellow-soft: #fff4ba;
+
+    --about-blue: #2878eb;
+    --about-blue-deep: #174ea6;
+    --about-blue-soft: #eaf3ff;
+
+    --about-purple: #7758f6;
+    --about-purple-soft: #f0ecff;
+
+    --about-teal: #18ad9f;
+    --about-teal-soft: #e5f8f5;
+
+    --about-dark: #14161c;
+    --about-navy: #111c30;
+
+    --about-text: #454a54;
+    --about-muted: #767c87;
+    --about-border: #e1e6ed;
+
+    width: 100%;
+
+    overflow-x: clip;
+
+    background: #ffffff;
+}
+
+
+/* ==========================================================
+   OWN CONTAINER
+   Prevent Bootstrap/container interference
+========================================================== */
+
+.ms-about-container {
+    position: relative;
+
+    z-index: 5;
+
+    width:
+        min(
+            1240px,
+            calc(100% - 48px)
+        );
+
+    margin-inline: auto;
+}
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.ms-about-hero {
+    position: relative;
+
+    overflow: clip;
+
+    padding:
+        88px 0 72px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #ffffff 0%,
+            #ffffff 38%,
+            #f7faff 69%,
+            #fff8dc 100%
+        );
+}
+
+
+/* ==========================================================
+   BACKGROUND GRID
+========================================================== */
+
+.ms-about-grid-bg {
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0.35;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(34, 70, 120, 0.045) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(34, 70, 120, 0.045) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        105px 105px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.8),
+            rgba(0, 0, 0, 0.08)
+        );
+}
+
+
+/* ==========================================================
+   GLOWS
+========================================================== */
+
+.ms-about-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.ms-about-glow-blue {
+    width: 520px;
+    height: 520px;
+
+    left: -280px;
+    top: -200px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(40, 120, 235, 0.21),
+            rgba(40, 120, 235, 0.04) 55%,
+            transparent 72%
+        );
+}
+
+.ms-about-glow-yellow {
+    width: 560px;
+    height: 560px;
+
+    right: -290px;
+    bottom: -260px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 201, 7, 0.27),
+            rgba(255, 201, 7, 0.05) 54%,
+            transparent 72%
+        );
+}
+
+
+/* ==========================================================
+   TOP-RIGHT GEOMETRY
+   No stars
+========================================================== */
+
+.ms-about-geometry {
+    position: absolute;
+
+    right: 4%;
+    top: 45px;
+
+    width: 120px;
+    height: 90px;
+
+    opacity: 0.2;
+
+    pointer-events: none;
+}
+
+.ms-about-geometry span {
+    position: absolute;
+
+    display: block;
+}
+
+.ms-about-geometry .shape-yellow {
+    width: 60px;
+    height: 60px;
+
+    background:
+        var(--about-yellow);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-about-geometry .shape-blue {
+    width: 60px;
+    height: 60px;
+
+    left: 60px;
+
+    background:
+        var(--about-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            100% 100%
+        );
+}
+
+.ms-about-geometry .shape-purple {
+    width: 38px;
+    height: 38px;
+
+    left: 41px;
+    top: 34px;
+
+    border-radius: 50%;
+
+    background:
+        var(--about-purple);
+}
+
+
+/* ==========================================================
+   HERO LAYOUT
+========================================================== */
+
+.ms-about-hero-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.05fr)
+        minmax(420px, 0.95fr);
+
+    align-items: center;
+
+    gap: 56px;
+
+    padding-bottom: 54px;
+}
+
+.ms-about-hero-copy {
+    min-width: 0;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+
+/* ==========================================================
+   KICKER
+========================================================== */
+
+.ms-about-kicker {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 14px;
+
+    color: #927200;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.67rem;
+    font-weight: 850;
+
+    letter-spacing: 0.14em;
+}
+
+.ms-about-kicker > span {
+    width: 22px;
+    height: 3px;
+
+    border-radius: 100px;
+
+    background:
+        var(--about-yellow);
+}
+
+
+/* ==========================================================
+   HERO TITLE
+========================================================== */
+
+.ms-about-hero-copy h1 {
+    width: 100%;
+
+    max-width: 650px;
+
+    margin: 0;
+
+    color:
+        var(--about-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2.7rem,
+            4.6vw,
+            4rem
+        );
+
+    font-weight: 800;
+
+    line-height: 1.06;
+
+    letter-spacing:
+        -0.05em;
+
+    overflow-wrap: normal;
+
+    word-break: normal;
+}
+
+.ms-about-hero-copy h1 span {
+    color:
+        var(--about-blue);
+}
+
+
+/* ==========================================================
+   HERO DESCRIPTION
+========================================================== */
+
+.ms-about-hero-copy > p {
+    max-width: 560px;
+
+    margin:
+        23px 0 0;
+
+    color:
+        var(--about-text);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.98rem;
+
+    line-height: 1.74;
+}
+
+
+/* ==========================================================
+   BRAND MESSAGE
+========================================================== */
+
+.ms-about-brand-message {
+    width: fit-content;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin-top: 28px;
+
+    padding:
+        12px 15px;
+
+    border:
+        1px solid
+        rgba(40, 120, 235, 0.13);
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            110deg,
+            var(--about-blue-soft),
+            #fffbed
+        );
+}
+
+
+/* NO STAR - SIMPLE BLOCK MARK */
+
+.ms-about-brand-icon {
+    position: relative;
+
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background:
+        var(--about-yellow);
+}
+
+.ms-about-brand-icon span:first-child {
+    position: absolute;
+
+    width: 23px;
+    height: 23px;
+
+    left: 0;
+    top: 0;
+
+    background:
+        var(--about-blue);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-about-brand-icon span:last-child {
+    position: absolute;
+
+    width: 18px;
+    height: 18px;
+
+    right: 5px;
+    bottom: 5px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.75);
+}
+
+.ms-about-brand-message small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #967700;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.5rem;
+    font-weight: 850;
+
+    letter-spacing: 0.1em;
+}
+
+.ms-about-brand-message strong {
+    display: block;
+
+    color:
+        var(--about-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.78rem;
+    font-weight: 730;
+}
+
+
+/* ==========================================================
+   VISUAL AREA
+========================================================== */
+
+.ms-about-visual {
+    min-width: 0;
+
+    min-height: 440px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ==========================================================
+   ORBIT SYSTEM
+========================================================== */
+
+.ms-about-orbit {
+    position: relative;
+
+    width: 420px;
+    height: 420px;
+
+    display: grid;
+    place-items: center;
+
+    isolation: isolate;
+}
+
+
+/* ==========================================================
+   PULSING CIRCLES
+========================================================== */
+
+.ms-about-orbit-ring {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    border-radius: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    pointer-events: none;
+}
+
+
+/* OUTER */
+
+.ms-about-orbit-ring.ring-one {
+    width: 345px;
+    height: 345px;
+
+    border:
+        1px dashed
+        rgba(40, 120, 235, 0.28);
+
+    animation:
+        msAboutRingOuter
+        5.5s ease-in-out infinite;
+}
+
+
+/* MIDDLE */
+
+.ms-about-orbit-ring.ring-two {
+    width: 270px;
+    height: 270px;
+
+    border:
+        1px solid
+        rgba(255, 201, 7, 0.38);
+
+    animation:
+        msAboutRingMiddle
+        4.6s ease-in-out infinite;
+}
+
+
+/* INNER */
+
+.ms-about-orbit-ring.ring-three {
+    width: 205px;
+    height: 205px;
+
+    border:
+        1px dashed
+        rgba(119, 88, 246, 0.2);
+
+    animation:
+        msAboutRingInner
+        4s ease-in-out infinite;
+}
+
+
+/* Rings move inward / outward */
+
+@keyframes msAboutRingOuter {
+    0%,
+    100% {
+        transform:
+            translate(-50%, -50%)
+            scale(1);
+
+        opacity: 0.65;
+    }
+
+    50% {
+        transform:
+            translate(-50%, -50%)
+            scale(0.91);
+
+        opacity: 1;
+    }
+}
+
+@keyframes msAboutRingMiddle {
+    0%,
+    100% {
+        transform:
+            translate(-50%, -50%)
+            scale(0.9);
+    }
+
+    50% {
+        transform:
+            translate(-50%, -50%)
+            scale(1.06);
+    }
+}
+
+@keyframes msAboutRingInner {
+    0%,
+    100% {
+        transform:
+            translate(-50%, -50%)
+            scale(1.05);
+    }
+
+    50% {
+        transform:
+            translate(-50%, -50%)
+            scale(0.88);
+    }
+}
+
+
+/* ==========================================================
+   CENTER MINDSPARK
+========================================================== */
+
+.ms-about-center-mark {
+    position: relative;
+
+    z-index: 10;
+
+    width: 148px;
+    height: 148px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border:
+        7px solid
+        rgba(255, 255, 255, 0.95);
+
+    border-radius: 50%;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            145deg,
+            #2c7bef,
+            #174ea6
+        );
+
+    box-shadow:
+        0 25px 60px
+        rgba(28, 72, 139, 0.25);
+}
+
+
+/* ==========================================================
+   CENTER SHAPE - NO STAR
+========================================================== */
+
+.ms-center-shape {
+    position: relative;
+
+    width: 30px;
+    height: 22px;
+
+    margin-bottom: 8px;
+}
+
+.ms-center-shape span:first-child {
+    position: absolute;
+
+    width: 20px;
+    height: 20px;
+
+    left: 0;
+
+    background:
+        var(--about-yellow);
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            0 100%
+        );
+}
+
+.ms-center-shape span:last-child {
+    position: absolute;
+
+    width: 15px;
+    height: 15px;
+
+    right: 0;
+    bottom: 0;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.8);
+}
+
+.ms-about-center-mark strong {
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.08rem;
+    font-weight: 760;
+}
+
+.ms-about-center-mark small {
+    margin-top: 2px;
+
+    color:
+        rgba(255, 255, 255, 0.62);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.57rem;
+
+    letter-spacing: 0.07em;
+}
+
+
+/* ==========================================================
+   MOVING ORBIT LABELS
+========================================================== */
+
+.ms-about-orbit-item {
+    --orbit-radius: 165px;
+
+    position: absolute;
+
+    z-index: 15;
+
+    left: 50%;
+    top: 50%;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    white-space: nowrap;
+
+    padding:
+        9px 13px;
+
+    border:
+        1px solid
+        rgba(25, 55, 96, 0.08);
+
+    border-radius: 100px;
+
+    background:
+        rgba(255, 255, 255, 0.96);
+
+    color:
+        var(--about-dark);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.67rem;
+    font-weight: 720;
+
+    box-shadow:
+        0 10px 28px
+        rgba(25, 48, 82, 0.13);
+
+    will-change: transform;
+}
+
+.ms-about-orbit-item > span {
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+}
+
+
+/* ROBOTICS */
+
+.ms-about-orbit-item.robotics {
+    --orbit-radius: 172px;
+
+    animation:
+        msOrbitRobotics
+        19s linear infinite;
+}
+
+.ms-about-orbit-item.robotics > span {
+    background:
+        var(--about-yellow);
+}
+
+
+/* AI */
+
+.ms-about-orbit-item.ai {
+    --orbit-radius: 151px;
+
+    animation:
+        msOrbitAi
+        15s linear infinite;
+}
+
+.ms-about-orbit-item.ai > span {
+    background:
+        var(--about-purple);
+}
+
+
+/* CODING */
+
+.ms-about-orbit-item.coding {
+    --orbit-radius: 174px;
+
+    animation:
+        msOrbitCoding
+        22s linear infinite reverse;
+}
+
+.ms-about-orbit-item.coding > span {
+    background:
+        var(--about-blue);
+}
+
+
+/* STEM */
+
+.ms-about-orbit-item.stem {
+    --orbit-radius: 149px;
+
+    animation:
+        msOrbitStem
+        17s linear infinite reverse;
+}
+
+.ms-about-orbit-item.stem > span {
+    background:
+        var(--about-teal);
+}
+
+
+/* ==========================================================
+   ORBIT MOTION
+   Counter rotation keeps words upright
+========================================================== */
+
+@keyframes msOrbitRobotics {
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(205deg)
+            translateX(var(--orbit-radius))
+            rotate(-205deg);
+    }
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(565deg)
+            translateX(var(--orbit-radius))
+            rotate(-565deg);
+    }
+}
+
+@keyframes msOrbitAi {
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(315deg)
+            translateX(var(--orbit-radius))
+            rotate(-315deg);
+    }
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(675deg)
+            translateX(var(--orbit-radius))
+            rotate(-675deg);
+    }
+}
+
+@keyframes msOrbitCoding {
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(120deg)
+            translateX(var(--orbit-radius))
+            rotate(-120deg);
+    }
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(480deg)
+            translateX(var(--orbit-radius))
+            rotate(-480deg);
+    }
+}
+
+@keyframes msOrbitStem {
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(30deg)
+            translateX(var(--orbit-radius))
+            rotate(-30deg);
+    }
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(390deg)
+            translateX(var(--orbit-radius))
+            rotate(-390deg);
+    }
+}
+
+
+/* ==========================================================
+   STATS
+   FIX: NO TRANSLATE / NO CLIPPING
+========================================================== */
+
+.ms-about-stats {
+    position: relative;
+
+    z-index: 10;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin-top: 4px;
+
+    transform: none;
+}
+
+
+/* ==========================================================
+   STAT
+========================================================== */
+
+.ms-about-stat {
+    position: relative;
+
+    min-height: 142px;
+
+    overflow: hidden;
+
+    padding:
+        25px 28px;
+
+    border:
+        1px solid
+        var(--about-border);
+
+    border-radius: 20px;
+
+    background:
+        rgba(255, 255, 255, 0.97);
+
+    box-shadow:
+        0 16px 40px
+        rgba(24, 45, 77, 0.08);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.ms-about-stat:hover {
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 23px 48px
+        rgba(24, 45, 77, 0.13);
+}
+
+.ms-about-stat-index {
+    position: absolute;
+
+    right: 21px;
+    top: 20px;
+
+    color:
+        #d2d6dc;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.58rem;
+    font-weight: 850;
+}
+
+.ms-about-stat > strong {
+    display: block;
+
+    color:
+        var(--about-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2.2rem,
+            3vw,
+            2.7rem
+        );
+
+    font-weight: 820;
+
+    line-height: 1;
+
+    letter-spacing:
+        -0.045em;
+}
+
+.ms-about-stat > p {
+    margin:
+        11px 0 0;
+
+    color:
+        var(--about-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.76rem;
+    font-weight: 650;
+}
+
+.ms-about-stat-line {
+    position: absolute;
+
+    left: 27px;
+    right: 27px;
+    bottom: 0;
+
+    height: 4px;
+
+    border-radius:
+        100px 100px 0 0;
+}
+
+.ms-about-stat.yellow
+.ms-about-stat-line {
+    background:
+        var(--about-yellow);
+}
+
+.ms-about-stat.blue
+.ms-about-stat-line {
+    background:
+        var(--about-blue);
+}
+
+.ms-about-stat.purple
+.ms-about-stat-line {
+    background:
+        var(--about-purple);
+}
+
+
+/* ==========================================================
+   STORY
+========================================================== */
+
+.ms-about-story-section {
+    position: relative;
+
+    padding:
+        95px 0 105px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8fbff 0%,
+            #ffffff 43%,
+            #fffdf7 100%
+        );
+}
+
+
+/* ==========================================================
+   SECTION HEADING
+========================================================== */
+
+.ms-about-section-heading {
+    max-width: 720px;
+
+    margin:
+        0 auto 48px;
+
+    text-align: center;
+}
+
+.ms-about-section-heading
+.ms-about-kicker {
+    justify-content: center;
+}
+
+.ms-about-section-heading h2 {
+    margin: 0;
+
+    color:
+        var(--about-dark);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            2rem,
+            3.5vw,
+            2.9rem
+        );
+
+    font-weight: 780;
+
+    line-height: 1.2;
+
+    letter-spacing:
+        -0.035em;
+}
+
+.ms-about-section-heading h2 span {
+    color:
+        var(--about-blue);
+}
+
+.ms-about-section-heading p {
+    max-width: 620px;
+
+    margin:
+        16px auto 0;
+
+    color:
+        var(--about-muted);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.9rem;
+
+    line-height: 1.72;
+}
+
+
+/* ==========================================================
+   STORY GRID
+========================================================== */
+
+.ms-about-story-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+
+/* ==========================================================
+   STORY CARD
+========================================================== */
+
+.ms-about-card {
+    position: relative;
+
+    min-width: 0;
+    min-height: 350px;
+
+    overflow: hidden;
+
+    padding: 30px;
+
+    border-radius: 23px;
+
+    transition:
+        transform 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+.ms-about-card:hover {
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        0 24px 55px
+        rgba(23, 45, 77, 0.11);
+}
+
+
+/* ==========================================================
+   CARD NUMBER
+========================================================== */
+
+.ms-about-card-number {
+    position: absolute;
+
+    right: 22px;
+    top: 14px;
+
+    color:
+        rgba(20, 22, 28, 0.055);
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 4rem;
+    font-weight: 850;
+
+    line-height: 1;
+}
+
+
+/* ==========================================================
+   ICONS
+========================================================== */
+
+.ms-about-card-icon {
+    width: 58px;
+    height: 58px;
+
+    display: grid;
+    place-items: center;
+
+    margin-bottom: 23px;
+
+    border-radius: 17px;
+}
+
+.ms-about-card-icon svg {
+    width: 29px;
+    height: 29px;
+}
+
+.ms-about-card-icon.blue {
+    color:
+        var(--about-blue);
+
+    background:
+        var(--about-blue-soft);
+}
+
+.ms-about-card-icon.yellow {
+    color: #806300;
+
+    background:
+        var(--about-yellow-soft);
+}
+
+.ms-about-card-icon.purple {
+    color:
+        var(--about-purple);
+
+    background:
+        var(--about-purple-soft);
+}
+
+.ms-about-card-icon.teal {
+    color: #087d72;
+
+    background:
+        var(--about-teal-soft);
+}
+
+
+/* ==========================================================
+   CARD TYPOGRAPHY
+========================================================== */
+
+.ms-about-card-label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.58rem;
+    font-weight: 850;
+
+    letter-spacing: 0.13em;
+}
+
+.ms-about-card h3 {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 500px;
+
+    margin:
+        0 0 14px;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 1.35rem;
+    font-weight: 720;
+
+    line-height: 1.35;
+}
+
+.ms-about-card > p {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 530px;
+
+    margin: 0;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.86rem;
+
+    line-height: 1.72;
+}
+
+
+/* ==========================================================
+   WHO WE ARE
+========================================================== */
+
+.ms-about-card-who {
+    border:
+        1px solid
+        rgba(40, 120, 235, 0.15);
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #edf5ff
+        );
+}
+
+.ms-about-card-who
+.ms-about-card-label {
+    color:
+        var(--about-blue);
+}
+
+.ms-about-card-who h3 {
+    color:
+        var(--about-dark);
+}
+
+.ms-about-card-who > p {
+    color:
+        var(--about-muted);
+}
+
+.ms-about-card-accent {
+    position: absolute;
+
+    width: 175px;
+    height: 175px;
+
+    right: -100px;
+    bottom: -100px;
+
+    border-radius: 50%;
+
+    border:
+        32px solid
+        rgba(40, 120, 235, 0.07);
+}
+
+
+/* ==========================================================
+   DIFFERENT
+========================================================== */
+
+.ms-about-card-different {
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.1);
+
+    background:
+        linear-gradient(
+            145deg,
+            #111b2e,
+            #16345e
+        );
+
+    box-shadow:
+        0 20px 45px
+        rgba(16, 35, 65, 0.12);
+}
+
+.ms-about-card-different
+.ms-about-card-number {
+    color:
+        rgba(255, 255, 255, 0.07);
+}
+
+.ms-about-card-different
+.ms-about-card-label {
+    color:
+        var(--about-yellow);
+}
+
+.ms-about-card-different h3 {
+    color: #ffffff;
+}
+
+.ms-about-card-different > p {
+    color:
+        rgba(255, 255, 255, 0.64);
+}
+
+.ms-about-different-footer {
+    position: absolute;
+
+    left: 30px;
+    right: 30px;
+    bottom: 27px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color:
+        rgba(255, 255, 255, 0.66);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.65rem;
+    font-weight: 700;
+}
+
+.ms-about-different-footer i {
+    color:
+        var(--about-yellow);
+
+    font-style: normal;
+}
+
+
+/* ==========================================================
+   OFFER
+========================================================== */
+
+.ms-about-card-offer {
+    border:
+        1px solid
+        rgba(119, 88, 246, 0.16);
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #f4f1ff
+        );
+}
+
+.ms-about-card-offer
+.ms-about-card-label {
+    color:
+        var(--about-purple);
+}
+
+.ms-about-card-offer h3 {
+    color:
+        var(--about-dark);
+}
+
+
+/* ==========================================================
+   OFFER LIST
+========================================================== */
+
+.ms-about-offer-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin:
+        20px 0 0;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+.ms-about-offer-list li {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    padding:
+        10px 12px;
+
+    border:
+        1px solid
+        rgba(119, 88, 246, 0.09);
+
+    border-radius: 11px;
+
+    background:
+        rgba(255, 255, 255, 0.68);
+
+    color:
+        var(--about-text);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.76rem;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.ms-about-offer-list li:hover {
+    transform:
+        translateX(4px);
+
+    background:
+        #ffffff;
+}
+
+.ms-about-offer-list li span {
+    color:
+        var(--about-purple);
+
+    font-size: 0.56rem;
+    font-weight: 850;
+}
+
+
+/* ==========================================================
+   VISION
+========================================================== */
+
+.ms-about-card-vision {
+    border:
+        1px solid
+        rgba(24, 173, 159, 0.15);
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #eafaf7
+        );
+}
+
+.ms-about-card-vision
+.ms-about-card-label {
+    color:
+        #087d72;
+}
+
+.ms-about-card-vision h3 {
+    color:
+        var(--about-dark);
+}
+
+.ms-about-card-vision > p {
+    color:
+        var(--about-muted);
+}
+
+
+/* No quotation/star icon */
+
+.ms-about-vision-message {
+    position: absolute;
+
+    left: 30px;
+    right: 30px;
+    bottom: 25px;
+
+    padding:
+        11px 13px;
+
+    border-left:
+        3px solid
+        var(--about-teal);
+
+    border-radius:
+        0 9px 9px 0;
+
+    background:
+        rgba(255, 255, 255, 0.55);
+
+    color:
+        #47746f;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.67rem;
+    font-weight: 650;
+
+    line-height: 1.5;
+}
+
+
+/* ==========================================================
+   CLOSING
+========================================================== */
+
+.ms-about-closing {
+    position: relative;
+
+    overflow: hidden;
+
+    padding:
+        58px 0;
+
+    background:
+        linear-gradient(
+            110deg,
+            #111a2c,
+            #152d4e
+        );
+}
+
+.ms-about-closing
+.ms-about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+}
+
+.ms-about-closing-content {
+    max-width: 690px;
+}
+
+.ms-about-closing-content small {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color:
+        rgba(255, 255, 255, 0.42);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.51rem;
+    font-weight: 850;
+
+    letter-spacing: 0.12em;
+}
+
+.ms-about-closing-content h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size:
+        clamp(
+            1.35rem,
+            2vw,
+            1.85rem
+        );
+
+    font-weight: 700;
+
+    line-height: 1.35;
+}
+
+.ms-about-closing-content h2 span {
+    color:
+        var(--about-yellow);
+}
+
+
+/* ==========================================================
+   CLOSING TAGS
+========================================================== */
+
+.ms-about-closing-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+
+    gap: 7px;
+}
+
+.ms-about-closing-tags span {
+    padding:
+        7px 10px;
+
+    border-radius: 100px;
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+    font-size: 0.58rem;
+    font-weight: 750;
+}
+
+.ms-about-closing-tags .yellow {
+    color: #665000;
+
+    background:
+        var(--about-yellow);
+}
+
+.ms-about-closing-tags .purple {
+    color: #eee9ff;
+
+    background:
+        rgba(119, 88, 246, 0.28);
+}
+
+.ms-about-closing-tags .blue {
+    color: #e4efff;
+
+    background:
+        rgba(40, 120, 235, 0.28);
+}
+
+.ms-about-closing-tags .teal {
+    color: #dcfffb;
+
+    background:
+        rgba(24, 173, 159, 0.26);
+}
+
+
+/* ==========================================================
+   1100px
+========================================================== */
+
+@media (max-width: 1100px) {
+
+    .ms-about-hero-layout {
+        grid-template-columns:
+            minmax(0, 1fr)
+            390px;
+
+        gap: 35px;
+    }
+
+    .ms-about-orbit {
+        width: 370px;
+        height: 370px;
+    }
+
+    .ms-about-orbit-item.robotics,
+    .ms-about-orbit-item.coding {
+        --orbit-radius: 150px;
+    }
+
+    .ms-about-orbit-item.ai,
+    .ms-about-orbit-item.stem {
+        --orbit-radius: 132px;
+    }
+
+    .ms-about-orbit-ring.ring-one {
+        width: 305px;
+        height: 305px;
+    }
+
+    .ms-about-orbit-ring.ring-two {
+        width: 240px;
+        height: 240px;
+    }
+
+    .ms-about-orbit-ring.ring-three {
+        width: 185px;
+        height: 185px;
+    }
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .ms-about-hero {
+        padding-top: 70px;
+    }
+
+    .ms-about-container {
+        width:
+            min(
+                760px,
+                calc(100% - 36px)
+            );
+    }
+
+    .ms-about-hero-layout {
+        grid-template-columns: 1fr;
+
+        gap: 28px;
+
+        text-align: center;
+    }
+
+    .ms-about-kicker {
+        justify-content: center;
+    }
+
+    .ms-about-hero-copy h1 {
+        max-width: 720px;
+
+        margin-inline: auto;
+    }
+
+    .ms-about-hero-copy > p {
+        max-width: 620px;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ms-about-brand-message {
+        margin-left: auto;
+        margin-right: auto;
+
+        text-align: left;
+    }
+
+    .ms-about-visual {
+        min-height: 390px;
+    }
+
+    .ms-about-story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ms-about-closing
+    .ms-about-container {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .ms-about-closing-tags {
+        justify-content: center;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .ms-about-hero {
+        padding:
+            52px 0 48px;
+    }
+
+    .ms-about-container {
+        width:
+            calc(100% - 30px);
+    }
+
+    .ms-about-grid-bg {
+        background-size:
+            72px 72px;
+    }
+
+    .ms-about-geometry {
+        opacity: 0.1;
+
+        right: -15px;
+    }
+
+
+    /* HERO */
+
+    .ms-about-hero-layout {
+        padding-bottom: 25px;
+    }
+
+    .ms-about-hero-copy h1 {
+        font-size:
+            clamp(
+                2.05rem,
+                10vw,
+                2.8rem
+            );
+    }
+
+    .ms-about-hero-copy > p {
+        font-size: 0.87rem;
+    }
+
+
+    /* ORBIT */
+
+    .ms-about-visual {
+        min-height: 335px;
+    }
+
+    .ms-about-orbit {
+        width: 320px;
+        height: 320px;
+    }
+
+    .ms-about-center-mark {
+        width: 116px;
+        height: 116px;
+
+        border-width: 5px;
+    }
+
+    .ms-about-center-mark strong {
+        font-size: 0.9rem;
+    }
+
+    .ms-about-center-mark small {
+        font-size: 0.48rem;
+    }
+
+    .ms-center-shape {
+        transform:
+            scale(0.8);
+
+        margin-bottom: 3px;
+    }
+
+    .ms-about-orbit-ring.ring-one {
+        width: 265px;
+        height: 265px;
+    }
+
+    .ms-about-orbit-ring.ring-two {
+        width: 210px;
+        height: 210px;
+    }
+
+    .ms-about-orbit-ring.ring-three {
+        width: 160px;
+        height: 160px;
+    }
+
+    .ms-about-orbit-item {
+        padding:
+            7px 9px;
+
+        font-size: 0.56rem;
+    }
+
+    .ms-about-orbit-item.robotics,
+    .ms-about-orbit-item.coding {
+        --orbit-radius: 131px;
+    }
+
+    .ms-about-orbit-item.ai,
+    .ms-about-orbit-item.stem {
+        --orbit-radius: 111px;
+    }
+
+
+    /* STATS */
+
+    .ms-about-stats {
+        grid-template-columns: 1fr;
+
+        gap: 11px;
+
+        margin-top: 4px;
+    }
+
+    .ms-about-stat {
+        min-height: 118px;
+
+        padding: 20px;
+    }
+
+    .ms-about-stat > strong {
+        font-size: 2.2rem;
+    }
+
+
+    /* STORY */
+
+    .ms-about-story-section {
+        padding:
+            72px 0;
+    }
+
+    .ms-about-section-heading {
+        margin-bottom: 31px;
+    }
+
+    .ms-about-section-heading h2 {
+        font-size: 1.75rem;
+    }
+
+    .ms-about-section-heading p {
+        font-size: 0.83rem;
+    }
+
+    .ms-about-card {
+        min-height: auto;
+
+        padding: 23px;
+
+        border-radius: 19px;
+    }
+
+    .ms-about-card-number {
+        font-size: 3rem;
+    }
+
+    .ms-about-card h3 {
+        font-size: 1.13rem;
+    }
+
+    .ms-about-card > p {
+        font-size: 0.8rem;
+    }
+
+    .ms-about-different-footer,
+    .ms-about-vision-message {
+        position: relative;
+
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        margin-top: 24px;
+    }
+
+
+    /* CLOSING */
+
+    .ms-about-closing {
+        padding:
+            46px 0;
+    }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 480px) {
+
+    .ms-about-container {
+        width:
+            calc(100% - 24px);
+    }
+
+    .ms-about-hero-copy h1 {
+        font-size: 1.95rem;
+    }
+
+    .ms-about-brand-message {
+        width: 100%;
+
+        justify-content: flex-start;
+    }
+
+    .ms-about-visual {
+        min-height: 300px;
+    }
+
+    .ms-about-orbit {
+        width: 285px;
+        height: 285px;
+    }
+
+    .ms-about-center-mark {
+        width: 102px;
+        height: 102px;
+    }
+
+    .ms-about-orbit-ring.ring-one {
+        width: 235px;
+        height: 235px;
+    }
+
+    .ms-about-orbit-ring.ring-two {
+        width: 185px;
+        height: 185px;
+    }
+
+    .ms-about-orbit-ring.ring-three {
+        width: 142px;
+        height: 142px;
+    }
+
+    .ms-about-orbit-item {
+        padding:
+            6px 8px;
+
+        font-size: 0.5rem;
+    }
+
+    .ms-about-orbit-item.robotics,
+    .ms-about-orbit-item.coding {
+        --orbit-radius: 116px;
+    }
+
+    .ms-about-orbit-item.ai,
+    .ms-about-orbit-item.stem {
+        --orbit-radius: 97px;
+    }
+
+    .ms-about-offer-list li {
+        font-size: 0.71rem;
+    }
+
+    .ms-about-closing-content h2 {
+        font-size: 1.23rem;
+    }
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+========================================================== */
+
+@media (max-width: 350px) {
+
+    .ms-about-hero-copy h1 {
+        font-size: 1.78rem;
+    }
+
+    .ms-about-orbit {
+        width: 260px;
+        height: 260px;
+    }
+
+    .ms-about-center-mark {
+        width: 94px;
+        height: 94px;
+    }
+
+    .ms-about-orbit-ring.ring-one {
+        width: 215px;
+        height: 215px;
+    }
+
+    .ms-about-orbit-ring.ring-two {
+        width: 170px;
+        height: 170px;
+    }
+
+    .ms-about-orbit-ring.ring-three {
+        width: 130px;
+        height: 130px;
+    }
+
+    .ms-about-orbit-item.robotics,
+    .ms-about-orbit-item.coding {
+        --orbit-radius: 105px;
+    }
+
+    .ms-about-orbit-item.ai,
+    .ms-about-orbit-item.stem {
+        --orbit-radius: 88px;
+    }
+
+    .ms-about-orbit-item {
+        font-size: 0.46rem;
+    }
+
+    .ms-about-different-footer {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ms-about-orbit-ring,
+    .ms-about-orbit-item,
+    .ms-about-stat,
+    .ms-about-card,
+    .ms-about-offer-list li {
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+    .ms-about-orbit-item.robotics {
+        transform:
+            translate(-50%, -50%)
+            translate(-125px, -80px);
+    }
+
+    .ms-about-orbit-item.ai {
+        transform:
+            translate(-50%, -50%)
+            translate(120px, -75px);
+    }
+
+    .ms-about-orbit-item.coding {
+        transform:
+            translate(-50%, -50%)
+            translate(-125px, 85px);
+    }
+
+    .ms-about-orbit-item.stem {
+        transform:
+            translate(-50%, -50%)
+            translate(115px, 80px);
+    }
+}

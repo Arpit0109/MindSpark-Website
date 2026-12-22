@@ -1,0 +1,1174 @@
+/* =========================================================
+   MINDSPARK CONTACT / DEMO STRIP
+========================================================= */
+
+.ms-contact-strip {
+    --ms-yellow: #ffc907;
+    --ms-yellow-hover: #f4bf00;
+    --ms-yellow-soft: #fff7d0;
+
+    --ms-dark: #1c1a12;
+    --ms-text: #3f3c34;
+    --ms-muted: #777269;
+
+    --ms-white: #ffffff;
+    --ms-border: #e7e3d8;
+
+    position: relative;
+
+    z-index: 20;
+
+    width: 100%;
+
+    background:
+        linear-gradient(
+            95deg,
+            #1c1a12 0%,
+            #27241a 100%
+        );
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   MAIN CONTACT ROW
+========================================================= */
+
+.ms-contact-container {
+    width: min(100% - 40px, 1240px);
+
+    min-height: 64px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+
+    padding: 9px 0;
+}
+
+.ms-contact-message {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+/* FOR SCHOOLS BADGE */
+
+.ms-contact-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    padding: 7px 10px;
+
+    border-radius: 7px;
+
+    background: var(--ms-yellow);
+
+    color: var(--ms-dark);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.64rem;
+    font-weight: 850;
+
+    letter-spacing: 0.08em;
+}
+
+
+/* TEXT */
+
+.ms-contact-copy {
+    min-width: 0;
+}
+
+.ms-contact-copy strong {
+    display: block;
+
+    margin-bottom: 2px;
+
+    color: #ffffff;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.86rem;
+    font-weight: 750;
+}
+
+.ms-contact-copy span {
+    display: block;
+
+    color: rgba(255, 255, 255, 0.65);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.73rem;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   BOOK DEMO BUTTON
+========================================================= */
+
+.ms-demo-button {
+    min-height: 43px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    flex-shrink: 0;
+
+    padding: 10px 16px;
+
+    border: 1px solid var(--ms-yellow);
+    border-radius: 10px;
+
+    background: var(--ms-yellow);
+
+    color: var(--ms-dark);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.79rem;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 6px 16px rgba(255, 201, 7, 0.15);
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.ms-demo-button svg {
+    width: 16px;
+    height: 16px;
+
+    transition: transform 0.2s ease;
+}
+
+.ms-demo-button:hover {
+    background: var(--ms-yellow-hover);
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 9px 21px rgba(255, 201, 7, 0.24);
+}
+
+.ms-demo-button:hover svg {
+    transform: translateX(3px);
+}
+
+
+/* =========================================================
+   LEARNING / LOCATION STRIP
+========================================================= */
+
+.ms-learning-strip {
+    position: relative;
+
+    z-index: 19;
+
+    width: 100%;
+
+    border-bottom: 1px solid rgba(28, 26, 18, 0.07);
+
+    background: #fffaf0;
+}
+
+.ms-learning-container {
+    width: min(100% - 40px, 1240px);
+
+    min-height: 38px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    overflow: hidden;
+}
+
+.ms-learning-item {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    flex-shrink: 0;
+
+    color: #625d52;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.69rem;
+    font-weight: 650;
+
+    white-space: nowrap;
+}
+
+.ms-learning-dot {
+    width: 5px;
+    height: 5px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--ms-yellow);
+}
+
+.ms-learning-divider {
+    width: 1px;
+    height: 13px;
+
+    flex-shrink: 0;
+
+    background: #ddd7c8;
+}
+
+
+/* LOCATION */
+
+.ms-centres {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    margin-left: auto;
+
+    color: #666157;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.68rem;
+
+    white-space: nowrap;
+}
+
+.ms-centres svg {
+    width: 14px;
+    height: 14px;
+
+    color: #a78400;
+
+    flex-shrink: 0;
+}
+
+.ms-centres strong {
+    margin-left: 4px;
+
+    color: var(--ms-dark);
+
+    font-weight: 750;
+}
+
+
+/* =========================================================
+   MODAL OVERLAY
+========================================================= */
+
+.ms-contact-modal-overlay {
+    --ms-yellow: #ffc907;
+    --ms-yellow-hover: #f4bf00;
+    --ms-yellow-soft: #fff7d0;
+
+    --ms-dark: #1c1a12;
+    --ms-text: #3d3931;
+    --ms-muted: #777269;
+
+    --ms-white: #ffffff;
+    --ms-border: #e7e3d8;
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+
+    overflow-y: auto;
+
+    background:
+        rgba(19, 18, 13, 0.68);
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    animation: msOverlayFade 0.22s ease;
+}
+
+@keyframes msOverlayFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.ms-contact-modal {
+    position: relative;
+
+    width: 100%;
+    max-width: 485px;
+
+    margin: auto;
+
+    padding: 35px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 201, 7, 0.23);
+    border-radius: 24px;
+
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(255, 201, 7, 0.16),
+            transparent 28%
+        ),
+        #ffffff;
+
+    box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.28);
+
+    animation: msModalEnter 0.28s ease;
+}
+
+.ms-contact-modal::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: var(--ms-yellow);
+}
+
+@keyframes msModalEnter {
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(12px)
+            scale(0.985);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
+
+.ms-modal-close {
+    position: absolute;
+
+    top: 17px;
+    right: 17px;
+
+    z-index: 4;
+
+    width: 37px;
+    height: 37px;
+
+    padding: 0;
+
+    border: 1px solid var(--ms-border);
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.82);
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.ms-modal-close span {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 15px;
+    height: 1.7px;
+
+    border-radius: 100px;
+
+    background: var(--ms-dark);
+}
+
+.ms-modal-close span:first-child {
+    transform:
+        translate(-50%, -50%)
+        rotate(45deg);
+}
+
+.ms-modal-close span:last-child {
+    transform:
+        translate(-50%, -50%)
+        rotate(-45deg);
+}
+
+.ms-modal-close:hover {
+    background: var(--ms-yellow-soft);
+
+    border-color: rgba(255, 201, 7, 0.8);
+
+    transform: rotate(3deg);
+}
+
+.ms-modal-close:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.ms-modal-header {
+    padding-right: 28px;
+
+    margin-bottom: 24px;
+}
+
+.ms-modal-icon {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    margin-bottom: 18px;
+
+    border-radius: 14px;
+
+    background: var(--ms-yellow);
+
+    color: var(--ms-dark);
+
+    box-shadow:
+        0 8px 20px rgba(255, 201, 7, 0.23);
+}
+
+.ms-modal-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.ms-modal-tag {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #8d7000;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.66rem;
+    font-weight: 850;
+
+    letter-spacing: 0.12em;
+}
+
+.ms-modal-header h2,
+.ms-success-state h2 {
+    margin: 0;
+
+    color: var(--ms-dark);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 1.65rem;
+    font-weight: 760;
+
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+}
+
+.ms-modal-header p,
+.ms-success-state p {
+    margin: 11px 0 0;
+
+    color: var(--ms-muted);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.86rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.ms-form-error {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 17px;
+
+    padding: 10px 12px;
+
+    border: 1px solid #f3cccc;
+    border-radius: 10px;
+
+    background: #fff5f5;
+
+    color: #a52f2f;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.77rem;
+
+    line-height: 1.4;
+}
+
+.ms-error-icon {
+    width: 20px;
+    height: 20px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #c84747;
+
+    color: #ffffff;
+
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.ms-contact-form {
+    width: 100%;
+}
+
+.ms-form-group {
+    margin-bottom: 15px;
+}
+
+.ms-form-group label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--ms-dark);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+
+/* INPUT WITH ICON */
+
+.ms-input-wrapper {
+    position: relative;
+}
+
+.ms-input-wrapper svg {
+    position: absolute;
+
+    top: 50%;
+    left: 13px;
+
+    width: 18px;
+    height: 18px;
+
+    color: #979184;
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+
+    transition: color 0.2s ease;
+}
+
+.ms-input-wrapper input,
+.ms-phone-wrapper input {
+    width: 100%;
+
+    height: 49px;
+
+    border: 1px solid var(--ms-border);
+    border-radius: 11px;
+
+    background: #fff;
+
+    color: var(--ms-dark);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.84rem;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.ms-input-wrapper input {
+    padding: 0 14px 0 42px;
+}
+
+.ms-input-wrapper input::placeholder,
+.ms-phone-wrapper input::placeholder {
+    color: #aaa59a;
+}
+
+
+/* FOCUS */
+
+.ms-input-wrapper:focus-within svg {
+    color: #9b7b00;
+}
+
+.ms-input-wrapper input:focus,
+.ms-phone-wrapper input:focus {
+    border-color: var(--ms-yellow);
+
+    background: #fffefa;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 201, 7, 0.13);
+}
+
+
+/* PHONE */
+
+.ms-phone-wrapper {
+    display: grid;
+
+    grid-template-columns: 66px 1fr;
+}
+
+.ms-country-code {
+    height: 49px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--ms-border);
+    border-right: 0;
+
+    border-radius:
+        11px 0 0 11px;
+
+    background: #f8f6f0;
+
+    color: var(--ms-dark);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.81rem;
+    font-weight: 700;
+}
+
+.ms-phone-wrapper input {
+    padding: 0 14px;
+
+    border-radius:
+        0 11px 11px 0;
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON
+========================================================= */
+
+.ms-submit-button {
+    width: 100%;
+    min-height: 51px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    margin-top: 21px;
+
+    padding: 12px 18px;
+
+    border: 1px solid var(--ms-yellow);
+    border-radius: 11px;
+
+    background: var(--ms-yellow);
+
+    color: var(--ms-dark);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.86rem;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 9px 22px rgba(255, 201, 7, 0.23);
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.ms-submit-button svg {
+    width: 18px;
+    height: 18px;
+
+    transition: transform 0.2s ease;
+}
+
+.ms-submit-button:hover:not(:disabled) {
+    background: var(--ms-yellow-hover);
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 12px 28px rgba(255, 201, 7, 0.31);
+}
+
+.ms-submit-button:hover:not(:disabled) svg {
+    transform: translateX(3px);
+}
+
+.ms-submit-button:disabled {
+    opacity: 0.72;
+
+    cursor: wait;
+}
+
+
+/* SPINNER */
+
+.ms-submit-spinner {
+    width: 17px;
+    height: 17px;
+
+    border: 2px solid rgba(28, 26, 18, 0.25);
+    border-top-color: var(--ms-dark);
+    border-radius: 50%;
+
+    animation: msSpin 0.75s linear infinite;
+}
+
+@keyframes msSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* FORM NOTE */
+
+.ms-form-note {
+    max-width: 360px;
+
+    margin: 12px auto 0;
+
+    color: #969084;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.67rem;
+
+    text-align: center;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   SUCCESS
+========================================================= */
+
+.ms-success-state {
+    padding: 28px 5px 8px;
+
+    text-align: center;
+}
+
+.ms-success-icon {
+    width: 68px;
+    height: 68px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0 auto 19px;
+
+    border-radius: 50%;
+
+    background: var(--ms-yellow-soft);
+
+    color: #836800;
+}
+
+.ms-success-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.ms-success-state .ms-modal-tag {
+    margin-bottom: 7px;
+}
+
+.ms-success-state p {
+    max-width: 370px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ms-success-close {
+    min-width: 130px;
+    min-height: 46px;
+
+    margin-top: 24px;
+
+    padding: 10px 20px;
+
+    border: 1px solid var(--ms-yellow);
+    border-radius: 10px;
+
+    background: var(--ms-yellow);
+
+    color: var(--ms-dark);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.84rem;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.ms-success-close:hover {
+    background: var(--ms-yellow-hover);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .ms-contact-container {
+        width: calc(100% - 32px);
+    }
+
+    .ms-contact-copy span {
+        display: none;
+    }
+
+    .ms-learning-container {
+        width: calc(100% - 32px);
+
+        overflow-x: auto;
+
+        scrollbar-width: none;
+    }
+
+    .ms-learning-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .ms-centres {
+        margin-left: 8px;
+
+        padding-left: 12px;
+
+        border-left: 1px solid #ddd7c8;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .ms-contact-container {
+        width: calc(100% - 24px);
+
+        min-height: auto;
+
+        padding: 11px 0;
+
+        gap: 10px;
+    }
+
+    .ms-contact-message {
+        flex: 1;
+
+        gap: 9px;
+    }
+
+    .ms-contact-badge {
+        padding: 6px 7px;
+
+        font-size: 0.57rem;
+    }
+
+    .ms-contact-copy strong {
+        font-size: 0.72rem;
+
+        line-height: 1.3;
+    }
+
+    .ms-demo-button {
+        min-height: 39px;
+
+        padding: 8px 11px;
+
+        border-radius: 9px;
+
+        font-size: 0.7rem;
+    }
+
+    .ms-demo-button svg {
+        width: 14px;
+        height: 14px;
+    }
+
+
+    /* SECOND STRIP */
+
+    .ms-learning-container {
+        width: calc(100% - 24px);
+
+        min-height: 34px;
+
+        gap: 10px;
+    }
+
+    .ms-learning-item,
+    .ms-centres {
+        font-size: 0.61rem;
+    }
+
+
+    /* MODAL */
+
+    .ms-contact-modal-overlay {
+        align-items: flex-end;
+
+        padding: 12px;
+    }
+
+    .ms-contact-modal {
+        max-width: 100%;
+
+        max-height: calc(100vh - 24px);
+
+        overflow-y: auto;
+
+        padding:
+            29px 20px
+            calc(22px + env(safe-area-inset-bottom));
+
+        border-radius: 22px;
+    }
+
+    .ms-modal-close {
+        top: 14px;
+        right: 14px;
+
+        width: 35px;
+        height: 35px;
+    }
+
+    .ms-modal-header {
+        padding-right: 22px;
+
+        margin-bottom: 20px;
+    }
+
+    .ms-modal-icon {
+        width: 44px;
+        height: 44px;
+
+        margin-bottom: 15px;
+    }
+
+    .ms-modal-header h2,
+    .ms-success-state h2 {
+        font-size: 1.43rem;
+    }
+
+    .ms-modal-header p,
+    .ms-success-state p {
+        font-size: 0.8rem;
+    }
+
+    .ms-input-wrapper input,
+    .ms-phone-wrapper input,
+    .ms-country-code {
+        height: 48px;
+    }
+
+    .ms-submit-button {
+        min-height: 50px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .ms-contact-badge {
+        display: none;
+    }
+
+    .ms-contact-copy strong {
+        max-width: 175px;
+    }
+
+    .ms-demo-button span {
+        max-width: 75px;
+
+        line-height: 1.15;
+
+        text-align: center;
+    }
+
+    .ms-learning-strip {
+        display: none;
+    }
+
+    .ms-contact-modal-overlay {
+        padding: 8px;
+    }
+
+    .ms-contact-modal {
+        max-height: calc(100vh - 16px);
+
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 350px) {
+
+    .ms-contact-container {
+        width: calc(100% - 18px);
+    }
+
+    .ms-contact-copy strong {
+        max-width: 145px;
+
+        font-size: 0.67rem;
+    }
+
+    .ms-demo-button {
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+.ms-demo-button:focus-visible,
+.ms-modal-close:focus-visible,
+.ms-input-wrapper input:focus-visible,
+.ms-phone-wrapper input:focus-visible,
+.ms-submit-button:focus-visible,
+.ms-success-close:focus-visible {
+    outline: 3px solid rgba(255, 201, 7, 0.5);
+    outline-offset: 3px;
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ms-contact-modal-overlay,
+    .ms-contact-modal,
+    .ms-demo-button,
+    .ms-demo-button svg,
+    .ms-modal-close,
+    .ms-input-wrapper input,
+    .ms-phone-wrapper input,
+    .ms-submit-button,
+    .ms-submit-button svg,
+    .ms-success-close {
+        animation: none;
+        transition: none;
+    }
+}

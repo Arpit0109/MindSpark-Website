@@ -1,0 +1,224 @@
+
+/* MindSpark After-School Program — all styles namespaced to this page. */
+.asp-page {
+  --asp-blue: #08264c;
+  --asp-navy: #061b36;
+  --asp-blue-light: #eaf3ff;
+  --asp-gold: #ffcb09;
+  --asp-gold-dark: #e2aa00;
+  --asp-white: #fff;
+  --asp-ink: #172438;
+  --asp-muted: #647288;
+  --asp-border: #e2e7ee;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: #fff;
+  color: var(--asp-ink);
+  overflow-x: clip;
+}
+.asp-page *, .asp-page *::before, .asp-page *::after { box-sizing: border-box; }
+.asp-page button, .asp-page input { font: inherit; }
+.asp-page button { cursor: pointer; }
+.asp-page button:disabled { cursor: not-allowed; }
+.asp-page a { text-decoration: none; }
+.asp-page :is(button, a, input):focus-visible { outline: 3px solid #1597e8; outline-offset: 4px; }
+.asp-page h1, .asp-page h2, .asp-page h3, .asp-page h4, .asp-page h5, .asp-page p { margin: 0; }
+.asp-shell { width: min(100% - 48px, 1240px); margin-inline: auto; }
+.asp-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; border: 0; padding: 0; white-space: nowrap; clip: rect(0,0,0,0); overflow: hidden; }
+
+/* Hero */
+.asp-hero {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(117deg, #f7fbff 0%, #fff 44%, #fff9e8 100%);
+  border-bottom: 1px solid #eff0ee;
+}
+.asp-hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(#1b4b7910 1px, transparent 1px), linear-gradient(90deg, #1b4b7910 1px, transparent 1px); background-size: 85px 85px; mask-image: linear-gradient(90deg, #0006, transparent 90%); z-index: -1; }
+.asp-hero-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(32px, 6vw, 88px); min-height: 548px; padding-block: 78px 80px; }
+.asp-eyebrow { display: inline-flex; gap: 11px; align-items: center; font-size: 11px; line-height: 1.3; font-weight: 800; letter-spacing: 1.4px; color: #355a7d; }
+.asp-eyebrow-dot { width: 9px; height: 9px; flex: none; border-radius: 50%; background: var(--asp-gold); box-shadow: 0 0 0 5px #ffcb0926; }
+.asp-hero h1 { margin-top: 23px; max-width: 780px; font-size: clamp(42px, 5.2vw, 73px); font-weight: 850; line-height: 1.08; letter-spacing: -2.8px; color: var(--asp-navy); }
+.asp-hero h1 em { font-style: normal; color: #f0b700; }
+.asp-hero-copy > p { margin-top: 24px; max-width: 590px; line-height: 1.85; font-size: 16px; color: #58697f; }
+.asp-hero-actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+.asp-button { display: inline-flex; justify-content: center; align-items: center; gap: 13px; min-height: 49px; padding: 13px 21px; border-radius: 13px; font-size: 13px; font-weight: 800; white-space: nowrap; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+.asp-button:hover { transform: translateY(-2px); }
+.asp-button--primary { background: var(--asp-gold); color: #1d2632; box-shadow: 0 6px 0 #dfad0029, 0 9px 24px #efc21232; }
+.asp-button--primary:hover { background: #ffd63c; box-shadow: 0 6px 0 #dfad0029, 0 12px 28px #efc2124c; }
+.asp-button--outline { background: #fff; border: 1px solid #d6e1f0; color: #243b5b; }
+.asp-button--outline:hover { background: #f4f9ff; }
+.asp-hero-proof { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 29px; font-size: 12px; font-weight: 650; color: #64768b; }
+
+/* CSS-only educational artwork: no remote images or media dependencies */
+.asp-hero-art { min-height: 390px; height: min(29vw, 440px); max-height: 440px; position: relative; border-radius: 32px; background: radial-gradient(circle at 69% 15%, #385c98, #113c72 48%, #061f42 100%); overflow: hidden; box-shadow: 0 36px 75px #1f4d7d32; }
+.asp-art-grid { position: absolute; inset: 0; background-image: linear-gradient(#ffffff15 1px, transparent 1px), linear-gradient(90deg, #ffffff15 1px, transparent 1px); background-size: 36px 36px; mask-image: linear-gradient(to bottom, #000, #0006); }
+.asp-orbit { position: absolute; border: 1px solid #ffffff33; border-radius: 50%; transform: rotate(-20deg); }
+.asp-orbit--one { width: 360px; height: 200px; left: 50%; top: 45%; transform: translate(-50%, -50%) rotate(-20deg); }
+.asp-orbit--two { width: 470px; height: 290px; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(24deg); }
+.asp-art-chip { position: absolute; z-index: 4; display: inline-flex; gap: 9px; align-items: center; border: 1px solid #ffffff30; border-radius: 11px; background: #ffffff1b; backdrop-filter: blur(16px); color: #fff; padding: 11px 14px; font-weight: 800; letter-spacing: 1.2px; font-size: 9px; }
+.asp-art-chip--top { top: 26px; left: 24px; }
+.asp-art-chip--bottom { bottom: 25px; right: 25px; }
+.asp-art-glow { width: 8px; height: 8px; border-radius: 50%; background: #45f0ad; box-shadow: 0 0 0 5px #45f0ad36; }
+.asp-art-main { position: absolute; z-index: 2; left: 50%; top: 54%; width: 206px; height: 250px; transform: translate(-50%, -50%) rotate(-5deg); filter: drop-shadow(0 24px 28px #0004); }
+.asp-art-face { position: absolute; left: 17px; right: 17px; top: 0; height: 147px; border: 11px solid #e5efff; border-radius: 35px 35px 42px 42px; background: linear-gradient(135deg, #ffd842, #f1af00); display: flex; justify-content: center; align-items: center; gap: 32px; box-shadow: inset -12px -14px 0 #b881001e; }
+.asp-art-eye { width: 23px; height: 28px; border-radius: 48%; background: #07234b; position: relative; }
+.asp-art-eye::before { content: ""; position: absolute; left: 5px; top: 4px; width: 7px; height: 7px; background: #fff; border-radius: 50%; }
+.asp-art-mouth { position: absolute; width: 33px; height: 15px; border: 5px solid #07234b; border-top: 0; border-radius: 0 0 30px 30px; bottom: 26px; left: calc(50% - 16px); }
+.asp-art-body { position: absolute; bottom: 0; left: 41px; width: 123px; height: 112px; border: 10px solid #e6f0ff; border-radius: 23px 23px 35px 35px; background: #fff; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.asp-art-body span { width: 14px; height: 14px; border-radius: 50%; background: #ffc907; }
+.asp-art-body span:nth-child(2) { background: #185398; }
+.asp-art-body span:nth-child(3) { background: #ffc907; }
+.asp-art-arm { position: absolute; bottom: 36px; width: 34px; height: 90px; border: 9px solid #edf5ff; border-radius: 25px; background: #ffca08; }
+.asp-art-arm--left { left: 0; transform: rotate(23deg); }
+.asp-art-arm--right { right: 0; transform: rotate(-23deg); }
+.asp-art-antenna { position: absolute; width: 9px; height: 32px; background: #eaf1ff; border-radius: 8px; left: calc(50% - 4px); top: -28px; }
+.asp-art-antenna::before { content: ""; width: 20px; height: 20px; border-radius: 50%; background: #ffcb09; position: absolute; top: -13px; left: -5px; box-shadow: 0 0 0 9px #ffcb0928; }
+
+/* Facts */
+.asp-stats { background: var(--asp-navy); }
+.asp-stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); padding-block: 30px; }
+.asp-stats-grid > div { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 63px; border-right: 1px solid #ffffff25; }
+.asp-stats-grid > div:last-child { border-right: none; }
+.asp-stats-grid strong { color: var(--asp-gold); font-size: 26px; font-weight: 850; letter-spacing: -.6px; }
+.asp-stats-grid span { color: #d6e3f4; font-weight: 500; font-size: 12px; text-align: center; }
+
+/* Program tabs and projects */
+.asp-programs { padding-block: 86px 110px; background: #f8fafc; }
+.asp-section-heading { max-width: 700px; text-align: center; margin: 0 auto 42px; }
+.asp-section-kicker { display: inline-block; color: #245d94; letter-spacing: 1.7px; font-size: 11px; font-weight: 850; }
+.asp-section-heading h2, .asp-benefits h2 { margin-top: 14px; color: var(--asp-navy); font-size: clamp(29px, 3vw, 45px); font-weight: 850; letter-spacing: -1.5px; line-height: 1.18; }
+.asp-section-heading h2 em, .asp-benefits h2 em { font-style: normal; color: #e5aa00; }
+.asp-section-heading p { max-width: 600px; margin: 16px auto 0; color: var(--asp-muted); line-height: 1.7; font-size: 14px; }
+.asp-tabs { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-bottom: 20px; }
+.asp-tab { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-height: 116px; padding: 20px 25px; border: 1px solid var(--asp-border); border-radius: 18px; color: #223e5f; background: #fff; box-shadow: 0 3px 12px #092c4a08; text-align: left; transition: border .2s, transform .2s, box-shadow .2s, background .2s; }
+.asp-tab:hover { transform: translateY(-3px); border-color: #f1c51d; box-shadow: 0 12px 28px #12345a13; }
+.asp-tab--active { background: var(--asp-navy); color: #fff; border-color: var(--asp-navy); box-shadow: 0 12px 28px #03264c28; }
+.asp-tab--active::after { content: ""; position: absolute; width: 36px; height: 4px; border-radius: 5px; background: var(--asp-gold); left: 24px; bottom: 14px; }
+.asp-tab-caption { color: #708da7; font-size: 10px; font-weight: 850; letter-spacing: 1.2px; }
+.asp-tab--active .asp-tab-caption { color: #ffe08a; }
+.asp-tab strong { font-size: clamp(16px,1.6vw,22px); font-weight: 800; }
+.asp-tab small { color: #8191a4; font-size: 12px; }
+.asp-tab--active small { color: #c8d7e9; }
+.asp-tabpanel { border: 1px solid var(--asp-border); border-radius: 24px; background: #fff; padding: clamp(18px, 3vw, 34px); box-shadow: 0 16px 45px #1236590c; }
+.asp-panel-intro { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 25px; }
+.asp-pill { display: inline-flex; padding: 7px 11px; border-radius: 40px; background: #fff3c1; color: #805c00; font-size: 10px; font-weight: 850; letter-spacing: 1px; }
+.asp-panel-intro h3 { margin-top: 11px; font-weight: 830; font-size: clamp(21px,2vw,27px); color: var(--asp-navy); letter-spacing: -.7px; }
+.asp-panel-intro p { margin-top: 7px; font-size: 13px; line-height: 1.5; color: var(--asp-muted); }
+.asp-search { display: flex; align-items: center; gap: 9px; min-width: 210px; max-width: 340px; width: 100%; border: 1px solid #d8e2eb; border-radius: 12px; padding: 0 13px; background: #f9fbff; color: #65829c; }
+.asp-search input { width: 100%; min-width: 0; height: 42px; background: transparent; border: 0; outline: none; color: #172a45; font-size: 12px; }
+.asp-search input:focus-visible { outline: none; }
+.asp-search:focus-within { outline: 2px solid #60a1df; outline-offset: 1px; }
+.asp-search-results { margin: -8px 0 18px; color: #426785; font-size: 13px; }
+.asp-level { margin-top: 14px; border: 1px solid #e2eaf2; border-radius: 17px; overflow: hidden; }
+.asp-level-heading { margin: 0; font-size: inherit; }
+.asp-level-toggle { display: flex; width: 100%; min-height: 90px; padding: 17px 22px; border: none; background: #f7fafd; align-items: center; text-align: left; gap: 16px; transition: background .2s; }
+.asp-level-toggle:hover { background: #f1f7fc; }
+.asp-level-toggle[aria-expanded="true"] { background: #eef5fd; }
+.asp-level-number { display: grid; place-items: center; flex: none; width: 49px; height: 49px; border-radius: 14px; color: #113d6b; background: #fff; border: 1px solid #dceaf7; font-size: 19px; font-weight: 850; }
+.asp-level-heading-text { display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 0; }
+.asp-level-heading-text small { letter-spacing: 1px; font-size: 10px; font-weight: 850; color: #6886a2; }
+.asp-level-heading-text strong { font-size: clamp(14px,1.45vw,17px); font-weight: 800; color: #1b3d5f; }
+.asp-level-count { color: #63809d; font-size: 12px; font-weight: 750; white-space: nowrap; }
+.asp-level-chevron { display: grid; place-items: center; width: 36px; height: 36px; flex: none; border-radius: 10px; background: #fff; color: #466a88; }
+.asp-chevron { transition: transform .2s ease; }
+.asp-chevron--up { transform: rotate(180deg); }
+.asp-level-content { padding: 24px 23px 27px; background: #fff; }
+.asp-level-content[hidden] { display: none; }
+.asp-level-description { color: var(--asp-muted); font-size: 13px; line-height: 1.65; margin-bottom: 20px !important; }
+.asp-project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
+.asp-project-card { min-width: 0; display: flex; flex-direction: column; border: 1px solid #e5ebf3; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 14px #0e31530b; background: #fff; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.asp-project-card:hover { transform: translateY(-3px); box-shadow: 0 12px 25px #0c335b16; border-color: #c8dbee; }
+.asp-project-media { position: relative; display: grid; place-items: center; height: 146px; overflow: hidden; background: #123f73; }
+.asp-project-media--1 { background: linear-gradient(125deg,#11365e,#3167aa); }
+.asp-project-media--2 { background: linear-gradient(125deg,#213f61,#087e99); }
+.asp-project-media--3 { background: linear-gradient(125deg,#4c3481,#8559b0); }
+.asp-project-media--4 { background: linear-gradient(125deg,#154b5c,#2f8a6c); }
+.asp-project-media-rings { position: absolute; width: 230px; height: 230px; border: 1px solid #ffffff36; border-radius: 50%; top: -130px; right: -70px; box-shadow: 0 0 0 38px #ffffff0a, 0 0 0 80px #ffffff0a; }
+.asp-project-media-icon { position: relative; z-index: 2; display: grid; place-items: center; width: 65px; height: 65px; border-radius: 18px; background: #ffffff26; backdrop-filter: blur(8px); border: 1px solid #ffffff55; color: #fff; }
+.asp-project-media-number { position: absolute; bottom: 12px; left: 14px; color: #ffffffcc; font-size: 10px; letter-spacing: 1.25px; font-weight: 850; }
+.asp-video-ready { position: absolute; top: 10px; right: 10px; padding: 6px 9px; border-radius: 20px; color: #153f35; background: #d6ffeb; font-weight: 800; font-size: 10px; }
+.asp-project-body { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: 16px; }
+.asp-project-body h5 { font-size: 15px; font-weight: 800; line-height: 1.45; color: #1c3550; }
+.asp-project-body p { color: #8591a1; font-size: 11px; margin-top: 7px; }
+.asp-project-action { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; margin-top: 19px; min-height: 42px; padding: 9px 10px; border-radius: 10px; background: #f0f3f7; color: #7e8b9c; border: 1px solid #e8edf3; font-weight: 750; font-size: 12px; }
+.asp-project-action--ready { background: #fff1b7; color: #594500; border-color: #f2d85e; }
+.asp-project-action--ready:hover { background: #ffdc56; }
+.asp-project-action svg:last-child { margin-left: auto; }
+.asp-no-results, .asp-empty-state { padding: 20px; text-align: center; color: #687d90; font-size: 13px; }
+.asp-video-note { font-size: 12px; color: #7d8ba0; line-height: 1.65; text-align: center; margin-top: 18px !important; }
+
+/* Benefits and contact */
+.asp-benefits { background: #fff; padding-block: 85px; }
+.asp-benefits-layout { display: grid; grid-template-columns: 1fr 1.25fr; align-items: start; gap: 90px; }
+.asp-benefits-list { display: grid; gap: 24px; }
+.asp-benefits-list > div { display: grid; grid-template-columns: 34px 1fr; gap: 5px 16px; align-items: start; padding-bottom: 21px; border-bottom: 1px solid #e7edf3; }
+.asp-benefits-list > div:last-child { border-bottom: 0; }
+.asp-benefits-list span { grid-row: span 2; display: grid; place-items: center; width: 35px; height: 35px; background: #fff2c1; color: #9c7900; border-radius: 10px; font-size: 12px; font-weight: 900; }
+.asp-benefits-list strong { font-size: 16px; color: #163456; }
+.asp-benefits-list p { font-size: 13px; line-height: 1.6; color: var(--asp-muted); }
+.asp-cta { padding: 0 0 85px; background: #fff; }
+.asp-cta-inner { text-align: center; padding: 56px 20px; border-radius: 25px; background: linear-gradient(115deg, #061b36,#163d6a); color: white; }
+.asp-cta .asp-section-kicker { color: #ffd965; }
+.asp-cta h2 { margin-top: 14px; font-size: clamp(29px,3.3vw,43px); letter-spacing: -1.3px; }
+.asp-cta p { margin: 12px auto 24px; max-width: 560px; color: #c9daea; line-height: 1.65; font-size: 14px; }
+
+/* Video modal */
+.asp-player-backdrop { position: fixed; inset: 0; display: grid; place-items: center; padding: 20px; z-index: 20000; background: #061426dc; backdrop-filter: blur(8px); }
+.asp-player-dialog { width: min(100%, 920px); border: 1px solid #ffffff37; background: #fff; border-radius: 19px; overflow: hidden; box-shadow: 0 28px 70px #0008; }
+.asp-player-header { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 17px 20px; }
+.asp-player-header small { font-size: 10px; font-weight: 850; color: #b08200; letter-spacing: 1px; }
+.asp-player-header h3 { font-size: clamp(14px, 2vw, 20px); font-weight: 800; color: #132c4a; margin-top: 3px; }
+.asp-player-close { width: 38px; height: 38px; flex: none; display: grid; place-items: center; border: none; border-radius: 10px; color: #1f3858; background: #edf2f7; font-size: 27px; line-height: 1; }
+.asp-player-frame { position: relative; padding-top: 56.25%; background: #05080c; }
+.asp-player-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.asp-player-help { color: #697a8c; font-size: 12px; line-height: 1.5; padding: 12px 20px 16px; }
+
+@media (max-width: 1020px) {
+  .asp-hero-layout { gap: 25px; }
+  .asp-hero h1 { font-size: clamp(40px, 5vw, 58px); }
+  .asp-hero-art { min-height: 325px; }
+  .asp-project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .asp-benefits-layout { gap: 45px; }
+}
+@media (max-width: 740px) {
+  .asp-shell { width: min(100% - 30px, 1240px); }
+  .asp-hero-layout { grid-template-columns: 1fr; padding-block: 50px 48px; gap: 36px; }
+  .asp-hero h1 { font-size: clamp(39px, 10vw, 56px); letter-spacing: -1.8px; }
+  .asp-hero-copy > p { font-size: 14px; }
+  .asp-hero-art { width: 100%; min-height: 280px; height: 310px; }
+  .asp-art-main { transform: translate(-50%,-50%) scale(.77) rotate(-5deg); }
+  .asp-hero-proof { gap: 10px 17px; }
+  .asp-stats-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px 0; padding-block: 25px; }
+  .asp-stats-grid > div:nth-child(2) { border-right: none; }
+  .asp-stats-grid strong { font-size: 23px; }
+  .asp-programs { padding-block: 60px 70px; }
+  .asp-tabs { gap: 8px; }
+  .asp-tab { min-height: 96px; border-radius: 13px; padding: 14px 10px; }
+  .asp-tab--active::after { left: 10px; bottom: 8px; }
+  .asp-tab strong { font-size: 15px; }
+  .asp-tab small { font-size: 10px; }
+  .asp-tab-caption { font-size: 8px; }
+  .asp-panel-intro { flex-direction: column; align-items: stretch; }
+  .asp-search { max-width: none; }
+  .asp-tabpanel { padding: 12px; border-radius: 17px; }
+  .asp-level-toggle { padding: 12px; gap: 10px; min-height: 76px; }
+  .asp-level-number { width: 40px; height: 40px; font-size: 16px; }
+  .asp-level-count { font-size: 10px; }
+  .asp-level-chevron { width: 27px; height: 30px; }
+  .asp-level-content { padding: 14px; }
+  .asp-benefits { padding-block: 65px; }
+  .asp-benefits-layout { grid-template-columns: 1fr; gap: 35px; }
+  .asp-cta { padding-bottom: 55px; }
+  .asp-cta-inner { border-radius: 18px; padding: 42px 20px; }
+}
+@media (max-width: 470px) {
+  .asp-hero-actions .asp-button { width: 100%; }
+  .asp-project-grid { grid-template-columns: 1fr; gap: 14px; }
+  .asp-project-media { height: 156px; }
+  .asp-tab strong { font-size: 13px; }
+  .asp-tab-caption { letter-spacing: .2px; }
+  .asp-tab small { font-size: 9px; }
+  .asp-level-count { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .asp-page *, .asp-page *::before, .asp-page *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
